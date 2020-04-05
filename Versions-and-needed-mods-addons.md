@@ -25,8 +25,8 @@
 
 ***
 
-* **Weferlingen** (co40_domination_x_xx_blufor.gm_weferlingen_summer.pbo)
-* **Weferlingen Winter** (co40_domination_x_xx_blufor.gm_weferlingen_winter.pbo)
+* **Weferlingen Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_summer.pbo)
+* **Weferlingen Winter Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_winter.pbo)
     > Need Global Mobilization DLC
 
 ***
