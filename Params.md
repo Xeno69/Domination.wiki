@@ -77,4 +77,4 @@
     > It's available in the mission via Status Dialog (hold U-key to access the mission Status Dialog)<br/>
 * d_arsenal_mod / Use only mod weapons in Virtual Arsenal:<br/>
     > Default: 0 (enabled)<br/>
-    > If enabled and you use a CUP version of the mission then only CUP weapons will show up in Virtual Arsenal<br/>
+    > If enabled and you use a [CUP version](https://github.com/Xeno69/Domination/wiki/Versions-and-needed-mods-addons#CUP) of the mission then only CUP weapons will show up in Virtual Arsenal<br/>
