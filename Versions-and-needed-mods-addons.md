@@ -1,10 +1,11 @@
-### Please note that you need to load the mods/addons on the server and the clients too!
+### Please note that you need to load 3rd party mods/addons on the server and the clients too!
 <br/>
 
 * **Altis Blufor** (co40_domination_x_xx_blufor.altis.pbo)
 * **Altis Opfor** (co40_domination_x_xx_opfor.altis.pbo)
 * **Altis Blufor Carrier** (co40_domination_carrier_x_xx_blufor.altis.pbo)
 * **Malden Blufor** (co40_domination_x_xx_blufor.malden.pbo)
+* **Malden Blufor NBV** (co40_domination_4_24_blufor_nbv.malden.pbo)
 * **Stratis Blufor** (co40_domination_x_xx_blufor.stratis.pbo)
 * **Altis TT PvPvE** (tvt50_domination_x_xx_tt.altis.pbo)
     > Those versions need just Arma 3 vanilla (content from other A3 DLCs is also used but the missions run with A3 vanilla)
