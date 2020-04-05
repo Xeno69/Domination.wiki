@@ -1,4 +1,4 @@
-### Please note that you need too load the mods/addons on the server and the clients!
+### Please note that you need to load the mods/addons on the server and the clients too!
 <br/>
 
 * **Altis Blufor** (co40_domination_x_xx_blufor.altis.pbo)
