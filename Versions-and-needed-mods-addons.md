@@ -4,7 +4,7 @@
 * **Altis Blufor** (co40_domination_x_xx_blufor.altis.pbo)
 * **Altis Opfor** (co40_domination_x_xx_opfor.altis.pbo)
 * **Altis Blufor Carrier** (co40_domination_carrier_x_xx_blufor.altis.pbo)
-* **Malden Blufor** (co40_domination_x_xx_blufor.malden.pbo)
+* <a name="NBV"></a>**Malden Blufor** (co40_domination_x_xx_blufor.malden.pbo)
 * **Malden Blufor NBV** (co40_domination_4_24_blufor_nbv.malden.pbo)
 * **Stratis Blufor** (co40_domination_x_xx_blufor.stratis.pbo)
 * **Altis TT PvPvE** (tvt50_domination_x_xx_tt.altis.pbo)
