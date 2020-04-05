@@ -58,15 +58,13 @@
     > [RHSGREF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)<br/>
 
 ***
-**Rosche**
-* **Rosche Blufor** (co40_domination_x_xx_blufor.wl_rosche.pbo)
-    > Needs the Rosche island<br/>
-    > [Rosche, Germany Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)<br/>
-
-***
 **IFA3**
 * **IFA3** (co40_domination_x_xx_opfor_ifa3.staszow.pbo)
     > Needs IFA3 and CUP Terrains - Core<br/>
     > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
-
+***
+**Rosche**
+* **Rosche Blufor** (co40_domination_x_xx_blufor.wl_rosche.pbo)
+    > Needs the Rosche island<br/>
+    > [Rosche, Germany Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)<br/>
