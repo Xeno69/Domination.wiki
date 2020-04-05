@@ -1,6 +1,6 @@
 # Versions
 <br/>
-*Please note that you need too load the mods/addons on the server and the clients!*
+Please note that you need too load the mods/addons on the server and the clients!
 <br/>
 <br/>
 
