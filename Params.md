@@ -75,6 +75,23 @@
     > Default: 0 (enabled)<br/>
     > If enabled the mission uses BIs [Dynamic Groups nmanagement dialog](https://community.bistudio.com/wiki/Arma_3_Dynamic_Groups) <br/>
     > It's available in the mission via Status Dialog (hold U-key to access the mission Status Dialog)<br/>
-* d_arsenal_mod / Use only mod weapons in Virtual Arsenal:<br/>
+* d_arsenal_mod / Use only mod weapons in [Virtual Arsenal](https://community.bistudio.com/wiki/Arma_3_Arsenal):<br/>
     > Default: 0 (enabled)<br/>
     > If enabled and you use a [CUP version](https://github.com/Xeno69/Domination/wiki/Versions-and-needed-mods-addons#CUP) of the mission then only CUP weapons will show up in Virtual Arsenal<br/>
+* d_no_mortar_ar / Mortar bag packs in [Virtual Arsenal](https://community.bistudio.com/wiki/Arma_3_Arsenal):<br/>
+    > Default: 1 (No mortar bags)<br/>
+    > If set to 1/No then no mortar bags will be added to [Virtual Arsenal](https://community.bistudio.com/wiki/Arma_3_Arsenal)<br/>
+* d_with_base_sabotage / With base sabotage:<br/>
+    > Default: 1 (disabled)<br/>
+    > If set to 0 (Yes) then every now and then a group of elite soldiers will drop over your base and try to sabotage you<br/>
+* d_house_patrol / With enemy AI house patrol at main targets:<br/>
+    > Default: 0 (enabled)<br/>
+* d_pylon_lodout / Pylon loadout enabled:<br/>
+    > Default: 0 (enabled)<br/>
+    > If enabled players will be able to change they [pylon loadout](https://community.bistudio.com/wiki/Arma_3_Vehicle_Loadouts) when they enter a vehicle (available via hold action menu on base)<br/>
+* d_pylon_noclust / Remove cluster ammo from pylon loadout<br/>
+    > Default: 0 (enabled)<br/>
+    > Removes cluster bombs from pylon loadout if enabled because they cause too much lag in MP<br/>
+* d_without_sm_bonus / Without sidemission bonus vehicles:<br/>
+    > Default: 1 (disabled)<br/>
+    > If enabled no side mission bonus vehicle spawns if a side mission is resolved (see Malden NBV version)</br>
