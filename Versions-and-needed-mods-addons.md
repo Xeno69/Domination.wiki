@@ -49,24 +49,24 @@ Please note that you need too load the mods/addons on the server and the clients
 
 * **Altis RHS Blufor** (co40_domination_x_xx_rhs_blufor.altis.pbo)
 * **Altis RHS Opfor** (co40_domination_x_xx_rhs_opfor.altis.pbo)
-    > Need all RHS addons
-    > [RHSUSAF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
-    > [RHSAFRF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
-    > [RHSSAF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843632231)
-    > [RHSGREF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
+    > Need all RHS addons<br/>
+    > [RHSUSAF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)<br/>
+    > [RHSAFRF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)<br/>
+    > [RHSSAF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843632231)<br/>
+    > [RHSGREF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)<br/>
 
 ***
 
 * **Rosche Blufor** (co40_domination_x_xx_blufor.wl_rosche.pbo)
-    > Needs the Rosche island
-    > [Rosche, Germany Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)
+    > Needs the Rosche island<br/>
+    > [Rosche, Germany Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)<br/>
 
 ***
 
 * **IFA3** (co40_domination_x_xx_opfor_ifa3.staszow.pbo)
-    > Needs IFA3 and CUP Terrains - Core
-    > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)
-    > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)
+    > Needs IFA3 and CUP Terrains - Core<br/>
+    > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
+    > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
 
 ***
 
