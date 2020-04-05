@@ -1,6 +1,10 @@
 ### Please note that you need to load 3rd party mods/addons on the server and the clients too!
 <br/>
 
+**[ACE 3](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057) is automatically supported for all the versions below. If you run ACE 3 on the server the mission will start automatically in ACE mode.**
+
+***
+
 * **Altis Blufor** (co40_domination_x_xx_blufor.altis.pbo)
 * **Altis Opfor** (co40_domination_x_xx_opfor.altis.pbo)
 * **Altis Blufor Carrier** (co40_domination_carrier_x_xx_blufor.altis.pbo)
@@ -66,6 +70,3 @@
     > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
 
-***
-
-**ACE is also automatically supported. If you run ACE on the server the mission will start in ACE mode.**
