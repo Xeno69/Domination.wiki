@@ -185,3 +185,18 @@
     > Default: 120 (seconds)<br/>
     > Time it takes to fire a guided launcher again (too avoid players spamming targets with missiles)<br/>
     > Available options in seconds: 0 (disabled), 60, 120, 180, 240 and 300<br/>
+* **d_enable_civs / Enable civilians**<br/>
+    > Default: 0 (No, disabled; 1 or Yes to enable civilians)<br/>
+* **d_civ_unitcount / Civilian unit count per group**<br/>
+    > Default: 10<br/>
+    > Available options: 10, 15, 20, 25 and 30<br/>
+* **d_civ_groupcount / Civilian group count per target**<br/>
+    > Default: 2<br/>
+    > Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10<br/>
+* **d_civ_pnts/ Subtract score when a player kills a civilian:**<br/>
+    > Default: 3<br/>
+    > Available options: 0, 1, 2, 3, 4, 5, 10, 25, 50, 75 and 100<br/>
+* **d_disable_airai / Disable enemy air**<br/>
+    > Default: 0 (No, air ai enabled; 1 or Yes to disable air ai)<br/>
+* **d_arty_unlimited / Disable artillery cooldown**<br/>
+    > Default: 0 (No, artillery cooldown enabled; 1 or Yes to disable artillery cooldown)<br/>
