@@ -16,18 +16,18 @@ Please note that you need too load the mods/addons on the server and the clients
 
 * **Tanoa Blufor** (co40_domination_x_xx_blufor.tanoa.pbo)
 * **Tanoa TT PvPvE** (tvt50_domination_x_xx_tt.tanoa.pbo)
-    > Need A3 Apex expansion
+    > [Need A3 Apex expansion](https://store.steampowered.com/app/395180/Arma_3_Apex/)
 
 ***
 
 * **Livonia Blufor** (co40_domination_x_xx_blufor.enoch.pbo)
-    > Needs Contact DLC (Livonia/Enoch island is part of Contact DLC)
+    > [Needs Contact DLC (Livonia/Enoch island is part of the Contact DLC](https://store.steampowered.com/app/1021790/Arma_3_Contact/)
 
 ***
 
 * **Weferlingen Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_summer.pbo)
 * **Weferlingen Winter Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_winter.pbo)
-    > Need Global Mobilization DLC
+    > [Need Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
 ***
 
