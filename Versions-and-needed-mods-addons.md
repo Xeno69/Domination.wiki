@@ -22,13 +22,13 @@
 
 ***
 **Arma 3 Contact**
-* **Livonia Blufor** (co40_domination_x_xx_blufor.enoch.pbo)
+* **Livonia Blufor** (co40_domination_x_xx_blufor.enoch.pbo)<br/><br/>
     > [Needs Contact DLC (Livonia/Enoch island is part of the Contact DLC](https://store.steampowered.com/app/1021790/Arma_3_Contact/)
 
 ***
 **Global Mobilization DLC**
 * **Weferlingen Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_summer.pbo)
-* **Weferlingen Winter Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_winter.pbo)
+* **Weferlingen Winter Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_winter.pbo)<br/><br/>
     > [Need Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
 ***
@@ -37,7 +37,7 @@
 * **Chernarus Blufor** (co40_domination_x_xx_blufor.chernarus.pbo)
 * **Winter Chernarus Blufor** (co40_domination_x_xx_blufor.chernarus_winter.pbo)
 * **Sahrani Blufor** (co40_domination_x_xx_blufor.sara.pbo)
-* **Takistan Blufor** (co40_domination_x_xx_blufor.takistan.pbo)
+* **Takistan Blufor** (co40_domination_x_xx_blufor.takistan.pbo)<br/><br/>
     > Need **all **Arma 3 CUP addons plus CBA<br/>
     > [CBA A3 Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=450814997)<br/>
     > [CUP Units Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914)<br/>
@@ -50,7 +50,7 @@
 ***
 **RHS**
 * **Altis RHS Blufor** (co40_domination_x_xx_rhs_blufor.altis.pbo)
-* **Altis RHS Opfor** (co40_domination_x_xx_rhs_opfor.altis.pbo)
+* **Altis RHS Opfor** (co40_domination_x_xx_rhs_opfor.altis.pbo)<br/><br/>
     > Need all RHS addons<br/>
     > [RHSUSAF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)<br/>
     > [RHSAFRF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)<br/>
@@ -59,12 +59,12 @@
 
 ***
 **IFA3**
-* **IFA3** (co40_domination_x_xx_opfor_ifa3.staszow.pbo)
+* **IFA3** (co40_domination_x_xx_opfor_ifa3.staszow.pbo)<br/><br/>
     > Needs IFA3 and CUP Terrains - Core<br/>
     > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
 ***
 **Rosche**
-* **Rosche Blufor** (co40_domination_x_xx_blufor.wl_rosche.pbo)
+* **Rosche Blufor** (co40_domination_x_xx_blufor.wl_rosche.pbo)<br/><br/>
     > Needs the Rosche island<br/>
     > [Rosche, Germany Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)<br/>
