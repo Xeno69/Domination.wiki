@@ -34,7 +34,7 @@
 * **Sahrani Blufor** (co40_domination_x_xx_blufor.sara.pbo)
 * **Takistan Blufor** (co40_domination_x_xx_blufor.takistan.pbo)
     > Need **all **Arma 3 CUP addons plus CBA<br/>
-    > [CBA A3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)<br/>
+    > [CBA A3 Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=450814997)<br/>
     > [CUP Units Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914)<br/>
     > [CUP Vehicles Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=541888371)<br/>
     > [CUP Weapons Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)<br/>
