@@ -200,3 +200,145 @@
     > Default: 0 (No, air ai enabled; 1 or Yes to disable air ai)<br/>
 * **d_arty_unlimited / Disable artillery cooldown**<br/>
     > Default: 0 (No, artillery cooldown enabled; 1 or Yes to disable artillery cooldown)<br/>
+* **d_pun_civ / Punish for killing a civilian**<br/>
+    > Default: 0 (No, disabled; 1 or Yes to enable score punishment when killing a civilian)<br/>
+* **d_occ_bldgs / Enemy AI will occupy buildings**<br/>
+    > Default: 1 (Yes, enabled; 0 or No to disable)<br/>
+* **d_occ_cnt / Garrisoned infantry group count - occupy mode**<br/>
+    > Default: 4<br/>
+    > Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25 and 30<br/>
+* **d_occ_rad / Occupy deployment radius**<br/>
+    > Default: 250 (meter)<br/>
+    > Available options (in meter): 125, 250 and 350<br/>
+* **d_ovrw_cnt / Garrisoned infantry group count - overwatch mode**<br/>
+    > Default: 2<br/>
+    > Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25 and 30<br/>
+* **d_ovrw_rad / Overwatch deployment radius**<br/>
+    > Default: 250 (meter)<br/>
+    > Available options (in meter): 125, 250 and 350<br/>
+* **d_amb_cnt / Garrisoned infantry group count - ambush mode**<br/>
+    > Default: 2<br/>
+    > Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25 and 30<br/>
+* **d_amb_rad / Ambush deployment radius**<br/>
+    > Default: 250 (meter)<br/>
+    > Available options (in meter): 125, 250 and 350<br/>
+* **d_snp_cnt / Garrisoned infantry group count - sniper mode**<br/>
+    > Default: 2<br/>
+    > Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30 and 45<br/>
+* **d_snp_rad / Sniper deployment radius**<br/>
+    > Default: 425 (meter)<br/>
+    > Available options (in meter): 250, 425, 650 and 900<br/>
+* **d_snp_aware / Garrisoned infantry sniper mode - advanced awareness**<br/>
+    > Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
+* **d_snp_skill / Garrisoned infantry sniper mode - general skill**<br/>
+    > Default: -1<br/>
+    > Available options: -1 (default), 0.1, 0.2, 0.3, 0.4 (low), 0.5, 0.6 (medium), 0.7, 0.8 (hard), 0.9 and 1.0 (insane)<br/>
+* **d_snp_shake / Garrisoned infantry sniper mode - aimingShake skill**<br/>
+    > Default: -1<br/>
+    > Available options: -1 (default), 0.1, 0.2, 0.3, 0.4 (low), 0.5, 0.6 (medium), 0.7, 0.8 (hard), 0.9 and 1.0 (insane)<br/>
+* **d_max_bar_cnt / Maximum number of enemy infantry barracks**<br/>
+    > Default: 5<br/>
+    > Available options: 1, 2, 3, 4, 5, 6 and 7<br/>
+* **d_max_camp_cnt / Maximum number of enemy camps to capture**<br/>
+    > Default: -1<br/>
+    > Available options: -1 (3-5), 1, 2, 3, 4 and 5<br/>
+* **d_camp_center / Locate the first enemy camp to capture near the center of the main target**<br/>
+    > Default: 0 (No, disabled; 1 or Yes to spawn the first camp close to the main target center)<br/>
+* **d_WithAmbientRadio / With ambient radio:**<br/>
+    > Default: 1 (Yes, enabled; 0 or No to disable<br/>
+* **d_with_3Dicon / With 3D draw icon above wreck repair/ammo point:**<br/>
+    > Default: 1 (Yes, enabled; 0 or No to disable<br/>
+* **d_with_ai / With AI recruitment:**<br/>
+    > Default: 1 (No, disabled; 0 or Yes to enable<br/>
+    > When AI recruitment is enabled all players can mark artillery targets, call in artillery, call in a drop aircraft, call in CAS. They are also all engineers and medics.</br>
+* **d_with_ai_features / With AI features but no AI recruit:**<br/>
+    > Default: 1 (No, disabled; 0 or Yes to enable<br/>
+    > Same as d_with_ai above, just no AI recruitment<br/>
+* **d_max_ai / Recruit AI (max.):**<br/>
+    > Default: 8<br/>
+    > Available options: 4, 6, 8, 10, 12, 14 and 16<br/>
+* **d_ai_alone_in_vehicle / AI can drive vehicle without a player inside:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_WithMHQTeleport / Teleport or spawn at MHQ:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_MHQDisableNearMT / Disable MHQ if less than x m away from MT:**<br/>
+    > Default: 500 (meter)<br/>
+    > Available options (in meter): 0 (Off), 500, 700, 900, 1000 and 2000<br/>
+    > Removes fuel from MHQ if closer than x meters away from the main target center<br/>
+* **d_NoMHQTeleEnemyNear / No MHQ tele when enemy near:**<br/>
+    > Default: 50 (meter)<br/>
+    > Available options (in meter): 0 (Disabled), 50, 100, 200 and 500<br/>
+* **d_with_mhq_camo / MHQ Camo enabled:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+    > Spawns a camo net over the MHQ<br/>
+* **d_WithTeleToBase / Enable teleport to base:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_respawnatsql / Respawn at Squad Leader:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_MTTowerSatchelsOnly / MT Tower Satchels only:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+    > Main target can only be destroyed by satchels if enabled<br/>
+* **d_sub_kill_points / Subtract score when a player dies:**<br/>
+    > Default: 0<br/>
+    > Available options: 0 (No), 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10<br/>
+* **d_pilots_only / Only pilots can fly:**<br/>
+    > Default: 1 (No, disabled; 0 or Yes to enable<br/>
+    > If enabled a player needs pilot headgear and pilot uniform to fly<br/>
+* **d_WithLessArmor / Armor at main targets:**<br/>
+    > Default: 0<br/>
+    > Available options: 0 (Normal), 1 (Less) and 2 (None)<br/>
+* **d_WithLessArmor_side / Armor at side missions:**<br/>
+    > Default: 0<br/>
+    > Available options: 0 (Normal), 1 (Less) and 2 (None)<br/>
+* **d_EnemySkill / Skill Enemy:**<br/>
+    > Default: 0<br/>
+    > Available options: 1 (Low), 2 (Normal) and 3 (High)<br/>
+* **d_WithIsleDefense / With isle defense:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+    > Currently completely disabled as AI driving and path finding is not a strength of the game<br/>
+* **d_ParaAtBase / Parachute from base:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_HALOWaitTime / HALO at base wait time:**<br/>
+    > Default: 0<br/>
+    > Available options (in seconds): 0, 300, 600, 1800 and 3600<br/>
+    > Time a player has to wait till the next parajump from base<br/>
+* **d_WithJumpFlags / No parachute jump flags:**<br/>
+    > Default: 1 (No, disabled; 1 or Yes to enable<br/>
+* **d_HALOJumpHeight / HALO jump height:**<br/>
+    > Default: 2000 (meter)<br/>
+    > Available options (in meter): 500, 700, 888, 1000, 2000 and 5000<br/>
+* **d_LockArmored / Lock armored enemy armored vecs:**<br/>
+    > Default: 1 (No, disabled; 1 or Yes to enable<br/>
+* **d_LockCars / Lock armored enemy cars:**<br/>
+    > Default: 1 (No, disabled; 1 or Yes to enable<br/>
+* **d_LockAir / Lock armored enemy air vecs:**<br/>
+    > Default: 1 (No, disabled; 1 or Yes to enable<br/>
+* **d_enemy_vecs_lift / Enemy AI vehicles can be air lifted:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_maxnum_tks_forkick / Max number TKs for kick:**<br/>
+    > Default: 10<br/>
+    > Available options: 1, 2, 3, 5, 10, 20, 30, 40 and 1000000 (disable)<br/>
+    > Starting with 4.24 players won't get kicked but put into a jail for some time<br/>
+* **d_player_kick_shootingbase / Kick players shooting at base:**<br/>
+    > Default: 10<br/>
+    > Available options: 2, 3, 5, 10, 20, 30 and 1000 (No kick)<br/>
+* **d_no_teamkill / No teamkilling possible:**<br/>
+    > Default: 0 (Yes, enabled; 1 or No to disable<br/>
+* **d_sub_tk_points / Negative TK points:**<br/>
+    > Default: 10<br/>
+    > Available options: 0, 1, 5, 10, 20, 30 and 50<br/>
+    > Score a player gets subtracted for killing another player<br/>
+* **d_WreckDeleteTime / Delete wrecks after:**<br/>
+    > Default: 3600<br/>
+    > Available options: 1800, 3600, 5400, 7200 and -1 (Never)<br/>
+    > This is only for bonus vehicle wrecks players get when solving a side mission or a main target<br/>
+* **d_WreckMaxRepair / Wreck max repairs:**<br/>
+    > Default: 3<br/>
+    > Available options: 1, 2, 3, 4, 5, 10, 20 and 10000000 (Infinite)<br/>
+    > How often a bonus wreck can be repaired at the wreck point<br/>
+* **d_drop_radius / Air drop radius:**<br/>
+    > Default: 0 (meter)<br/>
+    > Available options (in meter): 0 (Exact position), 10, 30, 50 and 100<br/>
+* **d_drop_max_dist / Airdrop max. dist:**<br/>
+    > Default: 500 (meter)<br/>
+    > Available options (in meter): 100, 500, 1000, 2000, 5000 and 10000000 (Infinite)<br/>
