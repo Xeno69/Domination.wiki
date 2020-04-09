@@ -25,3 +25,6 @@ The following is based on the free mySQL database [mariaDB](https://mariadb.org/
 <br/>
 The first run of the mission will add all available Params from the mission to the dom_params2 table. You are now able to change all params directly in the database dom_params2 table.
 Please don't forget that the values in dom_params2 table will always overwrite the params a logged in admin may choose in server lobby or changes you've made to description.ext!!!
+<br/>
+<br/>
+Now player stats will be saved to the players table in the database and mission progress can be saved to a missionsave table (from inside the mission or automatically).
