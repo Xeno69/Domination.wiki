@@ -5,3 +5,5 @@ Welcome to the Domination wiki!
 [Versions and needed mods/addons](https://github.com/Xeno69/Domination/wiki/Versions-and-needed-mods-addons)
 
 [Database setup](https://github.com/Xeno69/Domination/wiki/Database-setup)
+
+[Additional database settings](https://github.com/Xeno69/Domination/wiki/Additional-database-settings)
