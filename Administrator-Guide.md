@@ -26,6 +26,6 @@ There are several types of enemy infantry:
 * guard - stationary
 * patrol - move along randomly placed waypoints around the target area
 * occupy - spawn inside buildings, free to move immediately - (configurable) number of groups
-* ambush (configurable) - spawn inside buildings, free to move when firedNear is triggered (if a gun fired within 69m of the unit) - (configurable) number of groups
-* overwatch (configurable) - spawn inside buildings, never move - (configurable) number of groups
+* ambush - spawn inside buildings, free to move when firedNear is triggered (if a gun fired within 69m of the unit) - (configurable) number of groups
+* overwatch - spawn inside buildings, never move - (configurable) number of groups
 * snipers - spawn in high elevation positions in a building or on roof - (configurable) number of groups - (configurable) sniper "awareness" - unit is aware of player positions and is scripted to fire at them if line-of-sight is favorable, this will negatively affect server performance
