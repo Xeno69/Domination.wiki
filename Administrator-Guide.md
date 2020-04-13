@@ -23,9 +23,13 @@ note having two targets can split the focus of players, sparsely populated serve
 
 victory condition may include clearing almost all enemies from the target area - a longer fight in each target area when this is enabled
 
-* respawn groups - an enemy group will spawn to recapture HQs - challenging for small player groups to hold captured HQs
+* respawn groups
 
-* enable fog - note: Domination automatically reduces bot skill and accuracy when fog is present
+an enemy group will spawn to recapture HQs - challenging for small player groups to hold captured HQs
+
+* enable fog
+
+note: Domination automatically reduces bot skill and accuracy when fog is present
 
 * view distance
 
@@ -33,9 +37,13 @@ can/cannot be changed by player
 5km default 10km max
 players with high-end hardware usually want more than the default setting, longer viewdistance is nice eye candy
 
-* revive allowed - enabled by default, disable for a more hardcore experience
+* revive allowed
 
-* enemy group settings - see below for more information
+enabled by default, disable for a more hardcore experience
+
+* enemy group settings
+
+see below for more information
 
 * armor at mission / side mission
 
