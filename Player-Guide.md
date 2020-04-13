@@ -1,0 +1,105 @@
+# Overview
+
+This document is intended to be a guide for players in different Domination combat roles.  Different player actions are available depending on player role and player location.
+
+# Join or create a squad
+
+Players who are in a squad can “see” each other with extra game overlays and can use “green text” group chat to talk or type.  Most importantly, you can teleport to the squad leader and quickly join the action.  Be sure to join or create a squad!
+
+To join a squad open the Domination menu (hold U and press 1) and click “Squad Management.”  Here you can join, create or invite players to a squad.
+
+# Revive a player
+
+Most Domination servers allow unconscious players to be revived by anyone.  To revive an unconscious player look directly at the player and use the mousewheel and spacebar.  Note the revive action requires the player to hold the spacebar until the action is complete.
+
+Reviving other players is required for a successful Domination game.  Most games are configured with many enemies outnumbering the players.  Getting killed is inevitable ...but your teammates can bring you back for more action.
+
+# Movement
+
+## Overview
+
+Due to the large size of Arma 3 maps players may be far from the action. Here are the most efficient methods to get to the fun:
+
+* teleport to a Mobile Headquarters (if MHQ is deployed)
+* teleport to your Squad Leader (if squad leader is alive)
+* parajump near the target
+
+Here are the least efficient methods:
+
+* fly a helicopter (every target area has anti-air defense)
+* walking or driving a vehicle (very slow and some targets are 10+ km distance)
+
+Some Domination servers emphasize realism and may disable the teleport option.  In that case, be sure you meet the server requirements to fill the “pilot” role for the team.  Realism servers often have dedicated pilots to transport players so be considerate.
+
+## How to teleport and parajump
+
+To quickly move to where you can join the fight you can consider these options:
+
+teleport between the following locations
+
+* base
+* mobile headquarters (MHQ) if deployed
+
+parajump
+
+* from base only
+
+To teleport or parajump from base, walk up to the “base flag” and use the mousewheel and spacebar.  The “base flag” can look different on each map.  Some maps will have a presentation “map board” stand.  Other maps will have a flagpole.  Just look for the “teleporter / parajump” marker on the map.
+
+See example “base flag” images below:
+
+![base flag](https://steamcommunity.com/sharedfiles/filedetails/?id=2059120183)
+
+To parajump, choose a location outside of the target zone and don’t forget to open your parachute!
+
+To teleport, choose a destination on the left.  Note if you are in a squad there is an option to select “Squad Leader” as the destination.  You will appear next to your squad leader.
+
+# Setting up an MHQ
+
+A mobile headquarters (MHQ) is critical to giving players a spawn point near the action.  Setting up an MHQ involves the following steps:
+
+* MHQ vehicle is available
+* pick up an ammobox
+* drive or fly the MHQ vehicle to “ammo service point”
+* move the vehicle near the target area
+* deploy the MHQ vehicle
+** use the mouswheel and choose “MHQ Menu” and choose “deploy MHQ”
+
+The process of establishing an MHQ usually only needs to happen once at a target area.  When a new target area is assigned it’s common for the players to elect someone to reposition the MHQ near the new combat area.
+
+# Artillery
+
+Domination servers support player-directed artillery.  There are two phases to executing artillery in Domination:
+
+* (tag) mark the target
+* (execute) call the artillery strike
+
+The mark phase is available in the laser designator “scoped” view by using the mousewheel.
+
+The execute phase is available in the Domination menu.
+
+Any player can tag an artillery target with a laser designator.  The type of artillery fired can be determined when tagging the strike.  There is usually an artillery “cooldown” period to limit the number of strikes.
+
+Who may execute an artillery strike varies from server settings.  Some servers will allow any player to execute the strike.  Other servers will restrict the execution to squad leaders and players in the artillery slots.
+
+Why didn’t the artillery fire?  Did you forget to execute the artillery?  Often players mark the artillery correctly but forget to issue the order to fire.
+
+# Close Air Support (CAS)
+
+CAS is the fast way to destroy an area.  An eligible player can use a laser designator to mark a target.  A friendly air asset will happily blow up that spot for you!  There is a five minute “cooldown” period to limit the number of strikes.  Please note that anti-air defenses can shoot down your friendly air.
+
+Ordering CAS is available in the laser designator “scoped” view by using the mousewheel.
+
+# Flying
+
+Fact: there is a 99% chance that you shouldn’t be flying.
+
+If you are flying then you hopefully you are experienced with all Arma controls.  There is a “magic” service area at player base to repair, rearm and refuel helicopters and jets.  Check the map for “plan service area” for these services.
+
+# Etiquette
+
+Connecting to a Domination game is almost always a join-in-progress connection where the game session may have been running for hours, days or even weeks.  Before you start, please be considerate of other players and how your actions may affect the ongoing game.
+
+Newbie players are a common sight on any Domination server.  Without knowing how to teleport or parajump, most players run to a nearby vehicle and start driving and flying.  Unfortunately a game like Arma is unforgiving to exposed vehicles or air assets doing a flyover a hot target.   Just as in the real world, a vehicle is a loud and easy target for rockets and missiles.  The newbie player usually drives unsupported into an area and dies in a fireball.
+
+Alternatively a more experienced player will examine the game situation and discuss strategies with other players.  In most cases there is no need to drive or fly at all.  Recognizing the “multiplayer” nature of Domination is critical to good gameplay.  A bad player rarely even notices his teammates and would perhaps have more fun playing offline.
