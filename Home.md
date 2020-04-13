@@ -10,6 +10,8 @@ The following buttons are important to playing Domination.
 
 **Almost all actions in Domination use the three keys above**.  Powerful keys!
 
+If you hold down the “U” key while you are playing then the Domination menu will appear on the left side of the screen.  The Domination menu is very important... so by association holding down the “U” key is very important.  Don't forget!
+
 WARNING: If the “U” key didn’t do anything then you must visit Arma settings and **configure the “Team switch” key**.  This should be configured to “U” key by default.
 
 ## Domination menu
