@@ -6,6 +6,8 @@ There are many, many mission parameters for Domination.  Resources here can help
 
 # Mission parameters
 
+This is only a partial selection of interesting missions parameters.  To see the full list of mission parameters with detailed descriptions see [Params](https://github.com/Xeno69/Domination/wiki/Params).
+
 * mission type
 
 main targets only / side targets only / both
