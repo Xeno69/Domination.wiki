@@ -72,12 +72,16 @@ this setting forces the players to fight into the center of town, brings fightin
 
 There are several types of enemy infantry:
 
-non-configurable - number of these groups is determined by the "armor" setting
+**non-configurable**
+
+these groups are not configurable, number of groups is determined by the mission "armor" setting (less armor, more infantry)
 
 * guard - stationary
 * patrol - move along randomly placed waypoints around the target area
 
-configurable - number of these groups is determined by a specific mission parameter
+**configurable**
+
+number of these groups is determined by a specific mission parameter
 
 * occupy infantry
 
