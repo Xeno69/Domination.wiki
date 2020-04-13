@@ -46,7 +46,7 @@ parajump
 
 To teleport or parajump from base, walk up to the “base flag” and use the mousewheel and spacebar.  The “base flag” can look different on each map.  Some maps will have a presentation “map board” stand.  Other maps will have a flagpole.  Just look for the “teleporter / parajump” marker on the map.
 
-See example “base flag” images below:
+Example “base flag”
 
 ![base flag](https://steamuserimages-a.akamaihd.net/ugc/1004808250867115416/1EFDCF4A3B8A303D85FB429D27AA1CE5D43CC380/)
 
