@@ -6,18 +6,53 @@ There are many, many mission parameters for Domination.  Resources here can help
 
 # Mission parameters
 
-NOTE: This list is ongoing and not yet a complete collection.  Some mission parameters may be missing.
+* mission type
 
-* mission type - main targets only - side targets only - both - note having two targets can split the focus of players, sparsely populated servers may want to choose main or side
+main targets only
+side targets only
+both
+note having two targets can split the focus of players, sparsely populated servers may want to choose main or side
+
 * enable fatigue - movement makes units tired
+
 * enable sway - unit hand shaking affects accuracy when firing a weapon
+
 * ranked / unranked - ranked will restrict weapons and combat features according to the player score
-* check target for enemies - victory condition may include clearing almost all enemies from the target area - a longer fight in each target area when this is enabled
-* respawn groups - an enemy group will spawn to recapture HQs - challenging for small servers to hold HQs
+
+* check target for enemies
+
+victory condition may include clearing almost all enemies from the target area - a longer fight in each target area when this is enabled
+
+* respawn groups - an enemy group will spawn to recapture HQs - challenging for small player groups to hold captured HQs
+
 * enable fog - note: Domination automatically reduces bot skill and accuracy when fog is present
-* view distance - can/cannot be changed by player, 5km default 10km max - players with high-end hardware usually want more than the default setting, longer viewdistance is nice eye candy
+
+* view distance
+
+can/cannot be changed by player
+5km default 10km max
+players with high-end hardware usually want more than the default setting, longer viewdistance is nice eye candy
+
 * revive allowed - enabled by default, disable for a more hardcore experience
+
 * enemy group settings - see below for more information
+
+* armor at mission / side mission
+
+Normal / Less / None
+Note that Domination automatically balances the infantry count according to the armor setting.  ie-- "None armor" games have more enemy infantry than "Normal armor" games.
+
+* flying - pilots only
+
+a strict way to enforce flying rules
+
+* enable civilians
+
+civilian centers and areas of focus are randomly generated, this has a negative impact on server performance
+
+* first capture hq in center of town
+
+this setting forces the players to fight into the center of town, brings fighting into an urban focus
 
 # Enemy infantry groups
 
