@@ -14,9 +14,11 @@ WARNING: If the “U” key didn’t do anything then you must visit Arma settin
 
 ## Domination menu
 
-todo - screenshot of Domination menu
+![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250)
 
-A significant part of Domination gameplay can be intuitively understood from the Domination menu.  As previously mentioned, hold the “U” key to see the Domination menu.
+Hold the “U” key and press "1" to see the Domination menu.
+
+A significant part of Domination gameplay can be intuitively understood from the Domination menu.
 
 # Overview
 
