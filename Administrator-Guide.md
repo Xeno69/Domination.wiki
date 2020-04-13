@@ -116,3 +116,14 @@ spawn in high elevation positions in a building or on roof
 (configurable) number of groups
 
 (configurable) sniper "awareness" - unit is aware of player positions and is scripted to fire at them if line-of-sight is favorable, this will negatively affect server performance
+
+# Database setup
+
+Domination can persist data with a properly configured database.  Setting up a database is optional.  Domination will function normally without any external database.
+
+With a connected database the following Domination data will be preserved across server reboots:
+
+* mission parameters
+* player scores and ranks
+
+Instructions to configure a database for Domination can be found at [Database setup](https://github.com/Xeno69/Domination/wiki/Database-setup).
