@@ -14,7 +14,7 @@ WARNING: If the “U” key didn’t do anything then you must visit Arma settin
 
 ## Domination menu
 
-![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250)
+![Domination menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2059114183)
 
 Hold the “U” key and press "1" to see the Domination menu.
 
