@@ -1,4 +1,4 @@
-# Domination Quickstart for Players
+# Quickstart for Players
 
 ## Important buttons
 
@@ -19,6 +19,8 @@ WARNING: If the “U” key didn’t do anything then you must visit Arma settin
 Hold the “U” key and press "1" to see the Domination menu.
 
 A significant part of Domination gameplay can be intuitively understood from the Domination menu.
+
+For more information see the [Player Guide](https://github.com/Xeno69/Domination/wiki/Player-Guide).
 
 # Overview
 
