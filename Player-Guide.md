@@ -2,6 +2,18 @@
 
 This document is intended to be a guide for players in different Domination combat roles.  Different player actions are available depending on player role and player location.
 
+# Domination menu
+
+![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250871172368/049F8E6D363F74C7A3385BB39356CD5557F68FB0/)
+
+Hold the “U” key to see the Domination menu.
+
+# Domination dashboard
+
+![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250867082153/4927AF27AF68776A33C0F429747BE912E3EA093C/)
+
+Hold the “U” key and press "1" to see the Domination dashboard.
+
 # Join or create a squad
 
 Players who are in a squad can “see” each other with extra game overlays and can use “green text” group chat to talk or type.  Most importantly, you can teleport to the squad leader and quickly join the action.  Be sure to join or create a squad!
@@ -87,7 +99,7 @@ Any player can tag an artillery target with a laser designator.  The type of art
 
 Who may execute an artillery strike varies from server settings.  Some servers will allow any player to execute the strike.  Other servers will restrict the execution to squad leaders and players in the artillery slots.
 
-Why didn’t the artillery fire?  Did you forget to execute the artillery?  Often players mark the artillery correctly but forget to issue the order to fire.
+_Why didn’t the artillery fire?_  Did you forget to execute the artillery?  Often players mark the artillery correctly but forget to issue the order to fire.
 
 # Close Air Support (CAS)
 
