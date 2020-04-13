@@ -1,14 +1,8 @@
-# Overview
-
-Welcome to the Domination wiki!
-
-Domination is an Arma 3 mission where human players fight bots and/or other humans for combat objective victories.  This award winning game mission stands as one of the oldest missions of the Arma franchise.  Domination was created by Xeno.  The game code repository is open source on [Github](https://github.com/Xeno69/Domination).
-
 # Domination Quickstart for Players
 
-The following buttons are important to playing Domination.
+## Important buttons
 
-**Important buttons**
+The following buttons are important to playing Domination.
 
 * mousewheel
 * spacebar
@@ -17,6 +11,18 @@ The following buttons are important to playing Domination.
 **Almost all actions in Domination use the three keys above**.  Powerful keys!
 
 WARNING: If the “U” key didn’t do anything then you must visit Arma settings and **configure the “Team switch” key**.  This should be configured to “U” key by default.
+
+## Domination menu
+
+todo - screenshot of Domination menu
+
+A significant part of Domination gameplay can be intuitively understood from the Domination menu.  As previously mentioned, hold the “U” key to see the Domination menu.
+
+# Overview
+
+Welcome to the Domination wiki!
+
+Domination is an Arma 3 mission where human players fight bots and/or other humans for combat objective victories.  This award winning game mission stands as one of the oldest missions of the Arma franchise.  Domination was created by Xeno.  The game code repository is open source on [Github](https://github.com/Xeno69/Domination).
 
 The Domination mission provides several important features for the players:
 
