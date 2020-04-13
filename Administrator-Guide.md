@@ -8,16 +8,21 @@ There are many, many mission parameters for Domination.  Resources here can help
 
 * mission type
 
-main targets only
-side targets only
-both
+main targets only / side targets only / both
+
 note having two targets can split the focus of players, sparsely populated servers may want to choose main or side
 
-* enable fatigue - movement makes units tired
+* enable fatigue
 
-* enable sway - unit hand shaking affects accuracy when firing a weapon
+movement makes units tired
 
-* ranked / unranked - ranked will restrict weapons and combat features according to the player score
+* enable sway
+
+unit hand shaking affects accuracy when firing a weapon
+
+* ranked / unranked
+
+ranked will restrict weapons and combat features according to the player score
 
 * check target for enemies
 
@@ -33,8 +38,8 @@ note: Domination automatically reduces bot skill and accuracy when fog is presen
 
 * view distance
 
-can/cannot be changed by player
-5km default 10km max
+can or cannot be changed by player / 5km default and 10km max
+
 players with high-end hardware usually want more than the default setting, longer viewdistance is nice eye candy
 
 * revive allowed
@@ -48,6 +53,7 @@ see below for more information
 * armor at mission / side mission
 
 Normal / Less / None
+
 Note that Domination automatically balances the infantry count according to the armor setting.  ie-- "None armor" games have more enemy infantry than "Normal armor" games.
 
 * flying - pilots only
@@ -66,9 +72,41 @@ this setting forces the players to fight into the center of town, brings fightin
 
 There are several types of enemy infantry:
 
+non-configurable - number of these groups is determined by the "armor" setting
+
 * guard - stationary
 * patrol - move along randomly placed waypoints around the target area
-* occupy - spawn inside buildings, free to move immediately - (configurable) number of groups
-* ambush - spawn inside buildings, free to move when firedNear is triggered (if a gun fired within 69m of the unit) - (configurable) number of groups
-* overwatch - spawn inside buildings, never move - (configurable) number of groups
-* snipers - spawn in high elevation positions in a building or on roof - (configurable) number of groups - (configurable) sniper "awareness" - unit is aware of player positions and is scripted to fire at them if line-of-sight is favorable, this will negatively affect server performance
+
+configurable - number of these groups is determined by a specific mission parameter
+
+* occupy infantry
+
+spawn inside buildings, free to move immediately
+
+(configurable) number of groups
+
+(configurable) spawn area radius (in meters)
+
+* ambush infantry
+
+spawn inside buildings, free to move when firedNear is triggered (if a gun fired within 69m of the unit)
+
+(configurable) number of groups
+
+(configurable) spawn area radius (in meters)
+
+* overwatch infantry
+
+spawn inside buildings, never move
+
+(configurable) number of groups
+
+(configurable) spawn area radius (in meters)
+
+* snipers infantry
+
+spawn in high elevation positions in a building or on roof
+
+(configurable) number of groups
+
+(configurable) sniper "awareness" - unit is aware of player positions and is scripted to fire at them if line-of-sight is favorable, this will negatively affect server performance
