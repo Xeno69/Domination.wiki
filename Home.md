@@ -67,6 +67,10 @@ Whether you play with arcade-magic settings or with strict realism settings itâ€
 
 # Resources
 
+[Player Guide](https://github.com/Xeno69/Domination/wiki/Player-Guide)
+
+[Administrator Guide](https://github.com/Xeno69/Domination/wiki/Administrator-Guide)
+
 [Params (server lobby/description.ext)](https://github.com/Xeno69/Domination/wiki/Params)
 
 [Versions and needed mods/addons](https://github.com/Xeno69/Domination/wiki/Versions-and-needed-mods-addons)
