@@ -48,7 +48,7 @@ To teleport or parajump from base, walk up to the “base flag” and use the mo
 
 See example “base flag” images below:
 
-![base flag](https://steamcommunity.com/sharedfiles/filedetails/?id=2059120183)
+![base flag](https://steamuserimages-a.akamaihd.net/ugc/1004808250867115416/1EFDCF4A3B8A303D85FB429D27AA1CE5D43CC380/)
 
 To parajump, choose a location outside of the target zone and don’t forget to open your parachute!
 
