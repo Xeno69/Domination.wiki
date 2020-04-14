@@ -18,13 +18,22 @@ WARNING: If the “U” key didn’t do anything then you must visit Arma settin
 
 ![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250871172368/049F8E6D363F74C7A3385BB39356CD5557F68FB0/)
 
-Hold the “U” key and press "1" to see the Domination menu.
+**IMPORTANT: Hold the “U” key to see the Domination menu.**
+
+Use the Domination menu to perform many different actions:
+
+* executing artillery strikes
+* calling air taxis
+* use hearing protection
+* open the Domination dashboard
 
 ## Domination dashboard
 
-![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250867082153/4927AF27AF68776A33C0F429747BE912E3EA093C/)
+![Domination dashboard](https://steamuserimages-a.akamaihd.net/ugc/1004808401667013424/2E80FBFC47E2D14C4313F93B7D237E6311643027/)
 
-A significant part of Domination gameplay can be intuitively understood from the Domination menu and the Domination dashboard.
+**IMPORTANT: Hold the “U” key and press "1" to see the Domination dashboard.**
+
+Look at these items carefully and familiarize yourself with the available features.  A significant part of Domination gameplay can be intuitively understood from the menu and the dashboard.
 
 For more information see the [Player Guide](https://github.com/Xeno69/Domination/wiki/Player-Guide).
 
