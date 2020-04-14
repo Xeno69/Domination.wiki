@@ -68,7 +68,7 @@ Some game style differences you may see:
 * limited player lives / unlimited player lives
 * “magic” healing or repairing / realistic wounds and damage
 
-There are many other mission settings which affect gameplay.  See the Administrator Guide for more information on how gameplay and server settings are related.
+There are many other mission settings which affect gameplay.  See the [Administrator Guide](https://github.com/Xeno69/Domination/wiki/Administrator-Guide) for more information on how gameplay and server settings are related.
 
 # The Goal
 
