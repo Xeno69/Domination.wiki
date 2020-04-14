@@ -124,6 +124,7 @@ Domination can persist data with a properly configured database.  Setting up a d
 With a connected database the following Domination data will be preserved across server reboots:
 
 * mission parameters
+* mission progress
 * player scores and ranks
 
-Instructions to configure a database for Domination can be found at [Database setup](https://github.com/Xeno69/Domination/wiki/Database-setup).
+More detailed instructions to configure a database for Domination can be found at [Database setup](https://github.com/Xeno69/Domination/wiki/Database-setup).
