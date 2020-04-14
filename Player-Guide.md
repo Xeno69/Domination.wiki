@@ -14,6 +14,10 @@ Hold the “U” key to see the Domination menu.
 
 Hold the “U” key and press "1" to see the Domination dashboard.
 
+# Ping a target so other players can see
+
+Press **shift-T** to ping a target.  A small yellow icon will briefly appear at the spot where you are looking.  **When you ping, all players on your side can see the yellow icon.**  This is an intuitive way to direct your teammates to fire on a specific target or area.
+
 # Join or create a squad
 
 Players who are in a squad can “see” each other with extra game overlays and can use “green text” group chat to talk or type.  Most importantly, you can teleport to the squad leader and quickly join the action.  Be sure to join or create a squad!
@@ -89,8 +93,6 @@ Be careful.  The enemy will hear you approach.  If you are too close to the targ
 
 use the mouswheel and choose “MHQ Menu” and choose “deploy MHQ”
 
-![MHQ menu](https://steamuserimages-a.akamaihd.net/ugc/1004808401667682593/E3CBB5232895913C5280C5F089A9235F2D9A5D55/)
-
 The process of establishing an MHQ usually only needs to happen once at a target area.  When a new target area is assigned it’s common for the players to elect someone to reposition the MHQ near the new combat area.
 
 # Artillery
@@ -115,6 +117,20 @@ _Why didn’t the artillery fire?_  Did you forget to execute the artillery?  Of
 CAS is the fast way to destroy an area.  An eligible player can use a laser designator to mark a target.  A friendly air asset will happily blow up that spot for you!  There is a five minute “cooldown” period to limit the number of strikes.  Please note that anti-air defenses can shoot down your friendly air.
 
 Ordering CAS is available in the laser designator “scoped” view by using the mousewheel.
+
+# MHQ Menu
+
+Some actions can only be executed while the player is standing at an MHQ.  Walk up to a deployed MHQ, use the mousewheel to highlight "MHQ Menu" and press spacebar.
+
+![MHQ menu](https://steamuserimages-a.akamaihd.net/ugc/1004808401667682593/E3CBB5232895913C5280C5F089A9235F2D9A5D55/)
+
+## UAV
+
+The MHQ menu provides free drones for observation.  The player must switch operation between pilot (drone movement) and turret (camera).  Note that "ping" markers (with shift-T) while in drone view cannot be seen by other players.
+
+## Satellite view
+
+A high altitude view of the current target area via satellite.
 
 # Flying
 
