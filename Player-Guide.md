@@ -10,7 +10,7 @@ Hold the “U” key to see the Domination menu.
 
 # Domination dashboard
 
-![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250867082153/4927AF27AF68776A33C0F429747BE912E3EA093C/)
+![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808401667013424/2E80FBFC47E2D14C4313F93B7D237E6311643027/)
 
 Hold the “U” key and press "1" to see the Domination dashboard.
 
