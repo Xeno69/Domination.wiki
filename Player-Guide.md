@@ -16,7 +16,9 @@ Hold the “U” key and press "1" to see the Domination dashboard.
 
 # Ping a target so other players can see
 
-Press **shift-T** to ping a target.  A small yellow icon will briefly appear at the spot where you are looking.  **When you ping, all players on your side can see the yellow icon.**  This is an intuitive way to direct your teammates to fire on a specific target or area.
+* shift - T
+
+Press **"Shift" key and "T" key** to ping a target.  A small yellow icon will briefly appear at the spot where you are looking.  **When you ping, all players on your side can see the yellow icon.**  This is an intuitive way to direct your teammates to fire on a specific target or area.
 
 # Join or create a squad
 
