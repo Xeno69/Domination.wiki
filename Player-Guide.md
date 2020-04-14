@@ -76,11 +76,20 @@ To teleport, choose a destination on the left.  Note if you are in a squad there
 A mobile headquarters (MHQ) is critical to giving players a spawn point near the action.  Setting up an MHQ involves the following steps:
 
 * MHQ vehicle is available
+
 * pick up an ammobox
-* drive or fly the MHQ vehicle to “ammo service point”
+
+drive or fly the MHQ vehicle to “ammo service point”
+
 * move the vehicle near the target area
+
+Be careful.  The enemy will hear you approach.  If you are too close to the target area your vehicle/helicopter will certainly be destroyed.
+
 * deploy the MHQ vehicle
-** use the mouswheel and choose “MHQ Menu” and choose “deploy MHQ”
+
+use the mouswheel and choose “MHQ Menu” and choose “deploy MHQ”
+
+![MHQ menu](https://steamuserimages-a.akamaihd.net/ugc/1004808401667682593/E3CBB5232895913C5280C5F089A9235F2D9A5D55/)
 
 The process of establishing an MHQ usually only needs to happen once at a target area.  When a new target area is assigned it’s common for the players to elect someone to reposition the MHQ near the new combat area.
 
@@ -111,7 +120,7 @@ Ordering CAS is available in the laser designator “scoped” view by using the
 
 Fact: there is a 99% chance that you shouldn’t be flying.
 
-If you are flying then you hopefully you are experienced with all Arma controls.  There is a “magic” service area at player base to repair, rearm and refuel helicopters and jets.  Check the map for “plan service area” for these services.
+If you are flying then you hopefully you are experienced with all Arma controls.  There is a “magic” service area at player base to repair, rearm and refuel helicopters and jets.  Check the map for “plane service area” for these services.
 
 # Etiquette
 
