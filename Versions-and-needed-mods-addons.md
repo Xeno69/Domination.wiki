@@ -23,7 +23,7 @@
 ***
 **Arma 3 Contact**
 * **Livonia Blufor** (co40_domination_x_xx_blufor.enoch.pbo)<br/><br/>
-    > [Needs Contact DLC (Livonia/Enoch island is part of the Contact DLC](https://store.steampowered.com/app/1021790/Arma_3_Contact/)
+    > [Needs Contact DLC (Livonia/Enoch island is part of the Contact DLC)](https://store.steampowered.com/app/1021790/Arma_3_Contact/)
 
 ***
 #### **Global Mobilization DLC**
