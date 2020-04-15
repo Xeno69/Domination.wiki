@@ -2,7 +2,7 @@
 
 This document is intended to be a guide for players in different Domination combat roles.  Different player actions are available depending on player role and player location.
 
-# Domination menu
+# <a name="Dominationmenu">Domination menu</a>
 
 ![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250871172368/049F8E6D363F74C7A3385BB39356CD5557F68FB0/)
 
