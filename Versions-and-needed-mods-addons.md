@@ -32,7 +32,7 @@
     > [Need Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
 ***
-**<a name="CUP">CUP</a>**
+#### **CUP**
 * **Chernarus 2020 Blufor** (co40_domination_x_xx_blufor.cup_chernarus_A3.pbo)
 * **Chernarus Blufor** (co40_domination_x_xx_blufor.chernarus.pbo)
 * **Winter Chernarus Blufor** (co40_domination_x_xx_blufor.chernarus_winter.pbo)
