@@ -13,7 +13,7 @@ The following is based on the free mySQL database [mariaDB](https://mariadb.org/
      **It is very important that you don't forget to copy the tbbmalloc dll files, both, from your extDB3 download folder to the A3 server folder or A3 game folder for a host.**
 
 3. Once mariaDB is installed open HeidiSQL and connect as root to the database (root password is set during mariaDB installation).
-   * Choose File->Execute SQL and select the Domination.sql file which you can find inside the Domination 7z File (I hope it is File->Execute SQL as I only have the german version of HeidiSQL). This should create the Domination database.
+   * Choose _File->Execute SQL_ and select the Domination.sql file which you can find inside the Domination 7z File (I hope it is _File->Execute SQL_ as I only have the german version of HeidiSQL). This should create the Domination database.
    * Now open the user management in Tools (still HeidiSQL) and create a new user. It’s up to you how you name this new user. Just make sure that you add the Domination object (green button on the right, new object?) and give the user the following rights:
 
    * ![DB Rights](https://github.com/Xeno69/Domination/blob/master/rights.jpg)
