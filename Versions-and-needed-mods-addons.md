@@ -58,7 +58,7 @@
     > [RHSGREF Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)<br/>
 
 ***
-**IFA3**
+**<a name="IFA3">IFA3</a>**
 * **IFA3** (co40_domination_x_xx_opfor_ifa3.staszow.pbo)<br/><br/>
     > Needs IFA3 and CUP Terrains - Core<br/>
     > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
