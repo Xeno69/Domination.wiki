@@ -20,7 +20,7 @@ The following is based on the free mySQL database [mariaDB](https://mariadb.org/
 4. Copy the domination-custom.ini file from the Domination 7z download @extDB3\sql_custom folder to the @extDB3\sql_custom folder in your Arma 3 server directory.
 5. Do the same with the extdb3-conf.ini file from the Domination 7z download @extDB3 folder. Copy it to the @extDB3 folder in your Arma 3 server directory.
 6. Open extdb3-conf.ini in your Arma 3 @extDB3 folder with a text editor and add the Domination user and the password for the Domination user (the ones from mariaDB that you set with HeidiSQL. **Don't use your root user and password**!).
-6. Now start your server with -servermod=@extDB3 and DB support should work as soon as you start the mission.
+7. Now start your server with -servermod=@extDB3 and DB support should work as soon as you start the mission.
 <br/>
 <br/>
 The first run of the mission will add all available Params from the mission to the dom_params2 table. You are now able to change all params directly in the database dom_params2 table.
