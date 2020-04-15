@@ -10,3 +10,8 @@ A:<br/>
 <br/><br/>**<a name="Database">Database</a>**<br/><br/>
 **Q: How does the mission do autosave to database or how do I enable it?**<br/>
 A: Simply set [d_db_auto_save](https://github.com/Xeno69/Domination/wiki/Additional-database-settings#d_db_auto_save)  in the dom_settings table to true<br/>
+
+<br/><br/>**<a name="Editing">Editing</a>**<br/><br/>
+**Q: How can I remove an item or items from Virtual Arsenal?**<br/>
+A: For that you need to edit the mission itself. Open [init\fn_preinit.sqf](https://github.com/Xeno69/Domination/blob/cb62773dce217877a1ba3624817adeea0624b8fa/co30_Domination.Altis/init/fn_preinit.sqf#L2119) in a text editor and search for d_remove_from_arsenal<br/>
+Select the correct array (rifles, launchers, etc) and add either the class name to the array or code to remove more than one class name at once (_this holds the class name in the code)<br/>
