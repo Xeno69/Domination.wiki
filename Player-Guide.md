@@ -120,15 +120,15 @@ Laser designator required to mark artillery and CAS
 
 ![laser designator](https://steamuserimages-a.akamaihd.net/ugc/1004808643938390415/0548319E319FE053435C1E73FA16A4C9BEE50177/)
 
-Mark Artillery and CAS in the Domination menu (hold "U" key)
+Mark Artillery and CAS in the Domination menu
 
 ![choose artillery or CAS](https://steamuserimages-a.akamaihd.net/ugc/1004808643938397371/0D5FE4BDC2942E40EB84F5DB934AEDEDE5DF217B/)
 
-Choose type of artillery and number of salvos
+Wile marking the target choose type of artillery and number of salvos to request
 
 ![mark artillery](https://steamuserimages-a.akamaihd.net/ugc/1004808643938400979/0F6D6E9A6255639045B91ECCF86D7A5D6FA22D60/)
 
-Call the artillery strike (may be restricted to squad leaders and artillery observer slots)
+Call the artillery strike (hold the "U" key, may be restricted to only squad leaders and artillery observer slots)
 
 ![call artillery](https://steamuserimages-a.akamaihd.net/ugc/1004808643938442593/BFA281354905E8C6F7F9913C39A61278F7087C60/)
 
