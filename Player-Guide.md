@@ -116,6 +116,24 @@ Who may execute an artillery strike varies from server settings.  Some servers w
 
 _Why didn’t the artillery fire?_  Did you forget to execute the artillery?  Often players mark the artillery correctly but forget to issue the order to fire.
 
+Laser designator required to mark artillery and CAS
+
+![laser designator](https://steamuserimages-a.akamaihd.net/ugc/1004808643938390415/0548319E319FE053435C1E73FA16A4C9BEE50177/)
+
+Mark Artillery and CAS in the Domination menu (hold "U" key)
+
+![choose artillery or CAS](https://steamuserimages-a.akamaihd.net/ugc/1004808643938397371/0D5FE4BDC2942E40EB84F5DB934AEDEDE5DF217B/)
+
+Choose type of artillery and number of salvos
+
+![mark artillery](https://steamuserimages-a.akamaihd.net/ugc/1004808643938400979/0F6D6E9A6255639045B91ECCF86D7A5D6FA22D60/)
+
+Call the artillery strike (may be restricted to squad leaders and artillery observer slots)
+
+![call artillery](https://steamuserimages-a.akamaihd.net/ugc/1004808643938442593/BFA281354905E8C6F7F9913C39A61278F7087C60/)
+
+Allow time for the bots to fire the salvos and flight time for the shells.  The delay before a splash depends on the map and location of the artillery units and the target.
+
 # Close Air Support (CAS)
 
 CAS is the fast way to destroy an area.  An eligible player can use a laser designator to mark a target.  A friendly air asset will happily blow up that spot for you!  There is a five minute “cooldown” period to limit the number of strikes.  Please note that anti-air defenses can shoot down your friendly air.
