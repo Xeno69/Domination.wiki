@@ -130,7 +130,9 @@ While marking the target choose type of artillery and number of salvos to reques
 
 Call the artillery strike (hold the "U" key, may be restricted to only squad leaders and artillery observer slots)
 
-![call artillery](https://steamuserimages-a.akamaihd.net/ugc/1004808643938442593/BFA281354905E8C6F7F9913C39A61278F7087C60/)
+![open call artillery dialog](https://steamuserimages-a.akamaihd.net/ugc/1004808643938487578/65AD420FC5FC49AE3A96F036B75E35A657B9E1AC/)
+
+![call artillery dialog](https://steamuserimages-a.akamaihd.net/ugc/1004808643938442593/BFA281354905E8C6F7F9913C39A61278F7087C60/)
 
 Allow time for the bots to fire the salvos and flight time for the shells.  The delay before a splash depends on the map and location of the artillery units and the target.
 
