@@ -124,7 +124,7 @@ Mark Artillery and CAS in the Domination menu
 
 ![choose artillery or CAS](https://steamuserimages-a.akamaihd.net/ugc/1004808643938397371/0D5FE4BDC2942E40EB84F5DB934AEDEDE5DF217B/)
 
-Wile marking the target choose type of artillery and number of salvos to request
+While marking the target choose type of artillery and number of salvos to request
 
 ![mark artillery](https://steamuserimages-a.akamaihd.net/ugc/1004808643938400979/0F6D6E9A6255639045B91ECCF86D7A5D6FA22D60/)
 
