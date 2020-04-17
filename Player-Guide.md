@@ -30,6 +30,8 @@ To join a squad open the Domination menu (hold U and press 1) and click “Squad
 
 Most Domination servers allow unconscious players to be revived by anyone.  To revive an unconscious player look directly at the player and use the mousewheel and spacebar.  Note the revive action requires the player to hold the spacebar until the action is complete.
 
+![Revive](https://steamuserimages-a.akamaihd.net/ugc/1004808643938261144/7A6BB03EABB3D1F96B9ED84B1195FA3CB32B61F6/)
+
 Reviving other players is required for a successful Domination game.  Most games are configured with many enemies outnumbering the players.  Getting killed is inevitable ...but your teammates can bring you back for more action.
 
 # Movement
