@@ -117,6 +117,10 @@
 #### **d_Terraindetail / Player can disable grass:**
     Default: 0 (Yes, enabled; 1 or No to disable it)
     If disabled players can not turn off gras (change terraingrid)
+#### **d_EnableSimulationCamps / Enable simulation for enemy camps:**
+    Default: 0 (Yes, enabled; 1 or No to disable it)
+    If disabled the simulation for object compositions at main targets is enabled (means they can be destroyed)
+    If disabled players can not turn off gras (change terraingrid)
 #### **d_WithRevive / With revive:**
     Default: 0 (Yes, enabled; 1 or No to disable it)
     If disabled no revive is available, players can then only spawn at one of the available spawn points when they die
@@ -194,9 +198,17 @@
 #### **d_civ_groupcount / Civilian group count per target**
     Default: 2
     Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10
-#### **d_civ_pnts/ Subtract score when a player kills a civilian:**
+#### **d_civ_pnts / Subtract score when a player kills a civilian:**
     Default: 3
     Available options: 0, 1, 2, 3, 4, 5, 10, 25, 50, 75 and 100
+#### **d_enable_civ_vehs / Civilian vehicles - enabled**
+    Default: 0 (Off)
+    Available options: Off, Very Low (10), Low (25), Medium (50), High (75) and Maximum (100)
+#### **d_enable_civ_vehs_rad / Civilian vehicles - spawn radius**
+    Default: 250 (meters)
+    Available options (in meters): 150, 250, 350 and 450
+#### **d_enable_civ_vehs_locked / Civilian vehicles - lock vehicles**
+    Default: 1 (Yes, enabled; 0 or No to disable)
 #### **d_disable_airai / Disable enemy air**
     Default: 0 (No, air ai enabled; 1 or Yes to disable air ai)
 #### **d_arty_unlimited / Disable artillery cooldown**
@@ -208,6 +220,9 @@
 #### **d_occ_cnt / Garrisoned infantry group count - occupy mode**
     Default: 4
     Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25 and 30
+#### **d_ai_awareness_rad / AI Advanced - enhanced awareness (common units)**
+    Default: -1 (No)
+    Available options in meters: No (-1), 10, 25, 50, 75, 100, 150, 200, 250, 300, 400, 450, 500, 550, 600, 650, 700, 800, 900 and 1000
 #### **d_occ_rad / Occupy deployment radius**
     Default: 250 (meter)
     Available options (in meter): 125, 250 and 350
@@ -231,6 +246,13 @@
     Available options (in meter): 250, 425, 650 and 900
 #### **d_snp_aware / Garrisoned infantry sniper mode - advanced awareness**
     Default: 0 (No, disabled; 1 or Yes to enable it)
+#### **d_ai_pursue_rad / AI Advanced - enemy active pursuit radius**
+    Default: -1 (no)
+    Available options in meters: -1 (No), 10, 25, 50, 75, 100, 125, 150, 175, 200, 225, 250, 275, 300, 400, 500, 750 and 1000
+#### **d_ai_aggressiveshoot / AI Advanced - enemy shoots aggressively at players**
+    Default: 0 (No, disabled; 1 or Yes to enable it)
+#### **d_ai_quickammo / AI Advanced - enemy granted frequent ammo refills**
+    Default: 0 (No, disabled; 1 or Yes to enable it)
 #### **d_snp_skill / Garrisoned infantry sniper mode - general skill**
     Default: -1
     Available options: -1 (default), 0.1, 0.2, 0.3, 0.4 (low), 0.5, 0.6 (medium), 0.7, 0.8 (hard), 0.9 and 1.0 (insane)
@@ -240,6 +262,9 @@
 #### **d_max_bar_cnt / Maximum number of enemy infantry barracks**
     Default: 5
     Available options: 1, 2, 3, 4, 5, 6 and 7
+#### **d_smallgrps / Reduce number of AI units in groups depending on player numbers**
+    Default: 0 (Yes, enabled; 1 or No to disable it)
+    Reduces enemy AI group size depending on player numbers. Lower player number, lower group count.
 #### **d_max_camp_cnt / Maximum number of enemy camps to capture**
     Default: -1
     Available options: -1 (3-5), 1, 2, 3, 4 and 5
