@@ -25,6 +25,9 @@
 #### **d_with_ranked / Ranked:**
     Default: 1 (No, disabled; 0 or Yes to enable it)
     If ranked mode is enabled then players need a specific rank to have access to better weapons, to fly attack planes and choppers. Calling in for example CAS costs score and so on
+#### **d_sm_dorandom / Random side missions:**
+    Default: 0 (Yes, enabled; 1 or No to disable it)
+    If disabled the order of side missions is always the same
 #### **d_bonus_vec_type / Bonus vehicles:**
     Default: 0
     Available options:
