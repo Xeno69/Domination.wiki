@@ -274,7 +274,7 @@
     Default: 1 (Yes, enabled; 0 or No to disable
 #### **d_with_3Dicon / With 3D draw icon above wreck repair/ammo point:**
     Default: 1 (Yes, enabled; 0 or No to disable
-### #### **d_with_ai / With AI recruitment:**
+#### **d_with_ai / With AI recruitment:**
     Default: 1 (No, disabled; 0 or Yes to enable
     When AI recruitment is enabled all players can mark artillery targets, call in artillery, call in a drop aircraft, call in CAS. They are also all engineers and medics.</br>
 #### **d_with_ai_features / With AI features but no AI recruit:**
