@@ -74,7 +74,7 @@
     If enabled the mission uses the game internal [Dynamic Simulation](https://community.bistudio.com/wiki/Arma_3_Dynamic_Simulation)
 #### **d_with_bis_dynamicgroups / With BIS Dynamic Groups (Squad Mgmt):**
     Default: 0 (Yes, enabled; 1 or No to disable it)
-    If enabled the mission uses BIs [Dynamic Groups nmanagement dialog](https://community.bistudio.com/wiki/Arma_3_Dynamic_Groups)
+    If enabled the mission uses BIs [Dynamic Groups management dialog](https://community.bistudio.com/wiki/Arma_3_Dynamic_Groups)
     It's available in the mission via Status Dialog (hold U-key to access the mission Status Dialog)
 #### **d_arsenal_mod / Use only mod weapons in [Virtual Arsenal](https://community.bistudio.com/wiki/Arma_3_Arsenal):**
     Default: 0 (Yes, enabled; 1 or No to disable it)
