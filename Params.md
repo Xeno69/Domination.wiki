@@ -180,7 +180,7 @@
 #### **d_enablefatigue / Disable fatigue:**
     Default: 1 (No, disabled; 0 or Yes to remove fatigue)
     If enabled (0, Yes) then players have no fatigue
-#### **d_enablefatigue / Disable sway:**
+#### **d_enablesway / Disable sway:**
     Default: 1 (No, disabled; 0 or Yes to remove sway)
     If enabled (0, Yes) then players will have no sway
 #### **d_mhqvec_create_cooldown / Seconds till a player can create a new vec at MHQ:**
