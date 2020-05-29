@@ -36,6 +36,7 @@
     - No main target bonus vehicles (2)
     - No bonus vehicles at all (3)
 #### **d_ao_check_for_ai / Seize condition for main target:**
+    Attention: Only for the coop and not for the TT versions
     Default: 1
     Available options:
     - All camps captured and radio tower destroyed (0)
