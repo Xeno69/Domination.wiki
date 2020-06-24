@@ -2,17 +2,38 @@
 
 This document is intended to be a guide for players in different Domination combat roles.  Different player actions are available depending on player role and player location.
 
+# Quickstart for Players
+
+## Important buttons
+
+The following buttons are important to playing Domination.
+
+* mousewheel
+* spacebar
+* **hold down the “U” key**
+
+**Almost all actions in Domination use the three keys above**.  Powerful keys!  Don't forget!
+
+WARNING: If the “U” key didn’t do anything then you must visit Arma settings and **configure the “Team switch” key**.  This should be configured to “U” key by default.
+
 # Domination menu
 
 ![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808250871172368/049F8E6D363F74C7A3385BB39356CD5557F68FB0/)
 
 Hold the “U” key to see the Domination menu.
 
+Use the Domination menu to perform many different actions:
+
+* executing artillery strikes
+* calling air taxis
+* use hearing protection
+* open the Domination dashboard
+
 # Domination dashboard
 
-![Domination menu](https://steamuserimages-a.akamaihd.net/ugc/1004808401667013424/2E80FBFC47E2D14C4313F93B7D237E6311643027/)
+![Domination dashboard](https://steamuserimages-a.akamaihd.net/ugc/1004808401667013424/2E80FBFC47E2D14C4313F93B7D237E6311643027/)
 
-Hold the “U” key and press "1" to see the Domination dashboard.
+Hold the “U” key and press "1" to see the Domination dashboard. The Domination dashboard contains information regarding the current objective and side objectives as well as squad functionality and client features.
 
 # Ping a target so other players can see
 
@@ -24,7 +45,12 @@ Press **"Shift" key and "T" key** to ping a target.  A small yellow icon will br
 
 Players who are in a squad can “see” each other with extra game overlays and can use “green text” group chat to talk or type.  Most importantly, you can teleport to the squad leader and quickly join the action.  Be sure to join or create a squad!
 
-To join a squad open the Domination menu (hold U and press 1) and click “Squad Management.”  Here you can join, create or invite players to a squad.
+To join a squad:
+
+* open the Domination menu (hold U and press 1)
+* click “Squad Management”
+* left menu: create, join or invite players to a squad
+* right menu: manager players within your squad (promote to squad leader, remove from squad etc.)
 
 # Revive a player
 
