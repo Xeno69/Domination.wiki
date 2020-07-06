@@ -19,45 +19,45 @@ Please note that those settings will overwrite the ones in the mission init file
 #### **d_tt_points**
 > Default: [30,7,15,5,10,5,10,4,2]<br/>
 > Special points for the PvPvE TT version<br/>
-> 30, // points for the main target winner team<br/>
-> 7, // points if draw (main target)<br/>
-> 15, // points for destroying main target radio tower<br/>
-> 5, // points for main target mission<br/>
-> 10, // points for sidemission<br/>
-> 5, // points for capturing a camp (main target)<br/>
-> 10, // points that get subtracted when loosing a mt camp again<br/>
-> 4, // points for destroying a vehicle of the other team<br/>
-> 2 // points for killing a member of the other team<br/>
+> - 30, // points for the main target winner team<br/>
+> - 7, // points if draw (main target)<br/>
+> - 15, // points for destroying main target radio tower<br/>
+> - 5, // points for main target mission<br/>
+> - 10, // points for sidemission<br/>
+> - 5, // points for capturing a camp (main target)<br/>
+> - 10, // points that get subtracted when loosing a mt camp again<br/>
+> - 4, // points for destroying a vehicle of the other team<br/>
+> - 2 // points for killing a member of the other team<br/>
 #### **d_cas_available_time**
 > Default: 600 (seconds)<br/>
 > Time it takes till CAS is available again<br/>
 #### **d_ranked_a**
 > Default: [20,[3,2,1,0],10,3,10,10,20,3,["Corporal","Sergeant","Lieutenant","Lieutenant","Sergeant","Corporal"],30,400,10,200,20,10,5,20,4,1,20,20,10,20]<br/>
 > d_ranked_a is used in the ranked version and some values if a SQL database is found and ranked is not on<br/>
-> 20, // points that an engineer must have to repair/refuel a vehicle<br/>
-> [3,2,1,0], // points engineers get for repairing an air vehicle, tank, car, other<br/>
-> 10, // points an artillery operator needs for a strike<br/>
-> 3, // points in the AI version for recruiting one soldier<br/>
-> 10, // points a player needs for an AAHALO parajump<br/>
-> 10, // points that get subtracted for creating a vehicle at a MHQ<br/>
-> 20, // points needed to create a vehicle at a MHQ<br/>
-> 3, // points a medic gets if someone heals at his Mash<br/>
-> ["Corporal","Sergeant","Lieutenant","Lieutenant","Sergeant","Corporal"], // Ranks needed to drive different vehicles, starting with: kindof wheeled APC, kindof Tank, kindof Helicopter (except the inital 4 helis), Plane, Ships/Boats, StaticWeapon<br/>
-> 30, // points that get added if a player is xxx m in range of a main target when it gets cleared<br/>
-> 400, // range the player has to be in to get the main target extra points<br/>
-> 10, // points that get added if a player is xxx m in range of a sidemission when the sidemission is resolved<br/>
-> 200, // range the player has to be in to get the sidemission extra points<br/>
-> 20, // points needed for an egineer to rebuild the support buildings at base<br/>
-> 10, // not used anymore !!! Was points needed to build MG Nest before<br/>
-> 5, // points needed in AI Ranked to call in an airtaxi<br/>
-> 20, // points needed to call in an air drop<br/>
-> 4, // points a medic gets when he heals another unit<br/>
-> 1, // points that a player gets when transporting others<br/>
-> 20, // points needed for activating satellite view<br/>
-> 20, // points needed to build a FARP (engineer)<br/>
-> 10, // points a player gets for reviving another player<br/>
-> 20, // points a Squad Leader needs for CAS<br/>
-> 20  // points a player gets for bringing a wreck to the repair point<br/>
+> - 20, // points that an engineer must have to repair/refuel a vehicle<br/>
+> - [3,2,1,0], // points engineers get for repairing an air vehicle, tank, car, other<br/>
+> - 10, // points an artillery operator needs for a strike<br/>
+> - 3, // points in the AI version for recruiting one soldier<br/>
+> - 10, // points a player needs for an AAHALO parajump<br/>
+> - 10, // points that get subtracted for creating a vehicle at a MHQ<br/>
+> - 20, // points needed to create a vehicle at a MHQ<br/>
+> - 3, // points a medic gets if someone heals at his Mash<br/>
+> - ["Corporal","Sergeant","Lieutenant","Lieutenant","Sergeant","Corporal"], // Ranks needed to drive different vehicles, starting with: kindof wheeled APC, kindof Tank, kindof Helicopter (except the inital 4 helis), Plane, Ships/Boats, StaticWeapon<br/>
+> - 30, // points that get added if a player is xxx m in range of a main target when it gets cleared<br/>
+> - 400, // range the player has to be in to get the main target extra points<br/>
+> - 10, // points that get added if a player is xxx m in range of a sidemission when the sidemission is resolved<br/>
+> - 200, // range the player has to be in to get the sidemission extra points<br/>
+> - 20, // points needed for an egineer to rebuild the support buildings at base<br/>
+> - 10, // not used anymore !!! Was points needed to build MG Nest before<br/>
+> - 5, // points needed in AI Ranked to call in an airtaxi<br/>
+> - 20, // points needed to call in an air drop<br/>
+> - 4, // points a medic gets when he heals another unit<br/>
+> - 1, // points that a player gets when transporting others<br/>
+> - 20, // points needed for activating satellite view<br/>
+> - 20, // points needed to build a FARP (engineer)<br/>
+> - 10, // points a player gets for reviving another player<br/>
+> - 20, // points a Squad Leader needs for CAS<br/>
+> - 20  // points a player gets for bringing a wreck to the repair point<br/>
 #### **d_points_needed**
 > Default: [20,50,90,140,200,270,500]<br/>
 > Points needed for to progress rank (Corporal, Sergeant, Lieutenant, Captain, Major, Colonel and General).<br/>
