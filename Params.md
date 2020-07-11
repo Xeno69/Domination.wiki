@@ -10,21 +10,34 @@
 #### **d_TimeOfDay / Time of day**
 > Default: 7<br/>
 > Mission start time, available 00:00 - 23:00, 1 hour steps<br/>
-#### **d_with_targetselect / Players can select next main target:**
-> Default: 0, (Yes, enabled; 1 or No to disable it)<br/>
-> Players can select the next main target by map click<br/>
+#### **d_enablefatigue / Disable fatigue:**
+> Default: 1 (No, disabled; 0 or Yes to remove fatigue)<br/>
+> If enabled (0, Yes) then players have no fatigue<br/>
+#### **d_enablesway / Disable sway:**
+> Default: 1 (No, disabled; 0 or Yes to remove sway)<br/>
+> If enabled (0, Yes) then players will have no sway<br/>
 #### **d_with_targetselect_count / Players can select from available targets:**
 > Default: 4<br/>
-> Number of main targets players can select next target, Entire map/-1 for all targets<br/>
+> Number of main targets players can select next target, Entire map/-1 for all targets, Off/0 to turn off targetselect<br/>
 #### **d_MissionType / Mission Type:**
 > Default: 0<br/>
 > Available options:<br/>
 >   - Default Mission Type (0), means main targets and side missions can be played<br/>
 >   - Main Targets Only (1), only main targets will spawn<br/>
 >   - Side Missions Only (2), only side missions will show up<br/>
+#### **d_with_MainTargetEvents / Main target random events:**
+> Default: 0 (Never)<br/>
+> Available options:<br/>
+>   - Never (0)<br/>
+>   - Low (1)<br/>
+>   - Medium (2)<br/>
+>   - Always (-1)<br/>
+>   - Always, multiple events (-2)<br/>
 #### **d_with_ranked / Ranked:**
 > Default: 1 (No, disabled; 0 or Yes to enable it)<br/>
 > If ranked mode is enabled then players need a specific rank to have access to better weapons, to fly attack planes and choppers. Calling in for example CAS costs score and so on<br/>
+#### **d_transf_allow / Allow transfer of points to other players in ranked mode:**
+> Default: 0 (Yes), 1 (No) to turn it off<br/>
 #### **d_sm_dorandom / Random side missions:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled the order of side missions is always the same<br/>
@@ -83,6 +96,8 @@
 #### **d_no_mortar_ar / Mortar bag packs in [Virtual Arsenal](https://community.bistudio.com/wiki/Arma_3_Arsenal):**
 > Default: 1 (No, mortar bags; 0 or Yes to add them again)<br/>
 > If set to 1/No then no mortar bags will be added to [Virtual Arsenal](https://community.bistudio.com/wiki/Arma_3_Arsenal) (0 to make mortars show again)<br/>
+#### **d_ao_markers / Turn off markers at AO for tower and camps:**
+> Default: 1 (No, disabled; 0 or Yes to enable it)<br/>
 #### **d_with_base_sabotage / With base sabotage:**
 > Default: 1 (No)<br/>
 > If set to 0 (Yes) then every now and then a group of elite soldiers will drop over your base and try to sabotage you<br/>
@@ -94,9 +109,6 @@
 #### **d_pylon_noclust / Remove cluster ammo from pylon loadout**
 > Default: 0 (Yes, enabled; 1 or No to add cluster bombs again)<br/>
 > Removes cluster bombs from pylon loadout if enabled because they cause too much lag in MP<br/>
-#### **d_without_sm_bonus / Without sidemission bonus vehicles:**
-> Default: 1 (No, disabled; 0 or Yes for no bonus vecs)<br/>
-> If enabled no side mission bonus vehicle spawns if a side mission is resolved (see [Malden NBV version](https://github.com/Xeno69/Domination/wiki/Versions-and-needed-mods-addons#NBV) )</br>
 #### **d_with_minefield / With minefield at main targets:**
 > Default: 0 (Yes, enabled; 1 or No to disable minefields)<br/>
 > Sometimes spawns a random minefield at main targets if enabled<br/>
@@ -112,16 +124,27 @@
 #### **d_ViewdistanceChange / Viewdistance changable:**
 > Default: 0 (Yes, enabled; 1 or No for no vd change)<br/>
 > If disabled players can not change their client viewdistance<br/>
+#### **d_with_ai / With AI recruitment:**
+> Default: 1 (No, disabled; 0 or Yes to enable<br/>
+> When AI recruitment is enabled all players can mark artillery targets, call in artillery, call in a drop aircraft, call in CAS. They are also all engineers and medics.</br>
+#### **d_with_ai_features / With AI features but no AI recruit:**
+> Default: 1 (No, disabled; 0 or Yes to enable<br/>
+> Same as d_with_ai above, just no AI recruitment<br/>
+#### **d_max_ai / Recruit AI (max.):**
+> Default: 8<br/>
+> Available options: 4, 6, 8, 10, 12, 14 and 16<br/>
+#### **d_ai_alone_in_vehicle / AI can drive vehicle without a player inside:**
+> Default: 0 (Yes, enabled; 1 or No to disable<br/>
 #### **d_GrasAtStart / Grass:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
-> If disabled then no gras is rendered (changes terraingrid)<br/>
+> If disabled then no grass is rendered (changes terraingrid)<br/>
 #### **d_Terraindetail / Player can disable grass:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
-> If disabled players can not turn off gras (change terraingrid)<br/>
+> If disabled players can not turn off grass (change terraingrid)<br/>
 #### **d_EnableSimulationCamps / Enable simulation for enemy camps:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled the simulation for object compositions at main targets is enabled (means they can be destroyed)<br/>
-> If disabled players can not turn off gras (change terraingrid)<br/>
+> If disabled players can not turn off grass (change terraingrid)<br/>
 #### **d_WithRevive / With revive:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled no revive is available, players can then only spawn at one of the available spawn points when they die<br/>
@@ -160,6 +183,10 @@
 >   - Name only (1)<br/>
 >   - Marker only (2)<br/>
 >   - Health (3)<br/>
+#### **d_WithAmbientRadio / With ambient radio:**
+> Default: 1 (Yes, enabled; 0 or No to disable<br/>
+#### **d_with_3Dicon / With 3D draw icon above wreck repair/ammo point:**
+> Default: 1 (Yes, enabled; 0 or No to disable<br/>
 #### **d_AutoKickTime / Air vecs autokick time:**
 > Default: 1800 (seconds)<br/>
 > Autokick time means that a player who connects the first time during the mission will be kicked out of attack planes and choppers so he/she doesn't waste them<br/>
@@ -178,12 +205,6 @@
 #### **d_engineerfull / Engineer full repair (old versions):**
 > Default: 1 (No, disabled; 0 or Yes to enable it)<br/>
 > If enabled an engineer has a lot more options to repair and refuel a vehicle when he has a toolkit in his bag<br/>
-#### **d_enablefatigue / Disable fatigue:**
-> Default: 1 (No, disabled; 0 or Yes to remove fatigue)<br/>
-> If enabled (0, Yes) then players have no fatigue<br/>
-#### **d_enablesway / Disable sway:**
-> Default: 1 (No, disabled; 0 or Yes to remove sway)<br/>
-> If enabled (0, Yes) then players will have no sway<br/>
 #### **d_mhqvec_create_cooldown / Seconds till a player can create a new vec at MHQ:**
 > Default: 120 (seconds)<br/>
 > Available options in seconds: 0 (disabled), 60, 120, 300, 600, 1200 and 1800<br/>
@@ -191,6 +212,8 @@
 > Default: 120 (seconds)<br/>
 > Time it takes to fire a guided launcher again (too avoid players spamming targets with missiles)<br/>
 > Available options in seconds: 0 (disabled), 60, 120, 180, 240 and 300<br/>
+#### **d_arty_unlimited / Disable artillery cooldown**
+> Default: 0 (No, artillery cooldown enabled; 1 or Yes to disable artillery cooldown)<br/>
 #### **d_enable_civs / Enable civilians**
 > Default: 0 (No, disabled; 1 or Yes to enable civilians)<br/>
 #### **d_civ_unitcount / Civilian unit count per group**
@@ -212,18 +235,23 @@
 > Default: 1 (Yes, enabled; 0 or No to disable)<br/>
 #### **d_disable_airai / Disable enemy air**
 > Default: 0 (No, air ai enabled; 1 or Yes to disable air ai)<br/>
-#### **d_arty_unlimited / Disable artillery cooldown**
-> Default: 0 (No, artillery cooldown enabled; 1 or Yes to disable artillery cooldown)<br/>
-#### **d_pun_civ / Punish for killing a civilian**
-> Default: 0 (No, disabled; 1 or Yes to enable score punishment when killing a civilian)<br/>
 #### **d_occ_bldgs / Enemy AI will occupy buildings**
 > Default: 1 (Yes, enabled; 0 or No to disable)<br/>
-#### **d_occ_cnt / Garrisoned infantry group count - occupy mode**
-> Default: 4<br/>
-> Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25 and 30<br/>
 #### **d_ai_awareness_rad / AI Advanced - enhanced awareness (common units)**
 > Default: -1 (No)<br/>
 > Available options in meters: No (-1), 10, 25, 50, 75, 100, 150, 200, 250, 300, 400, 450, 500, 550, 600, 650, 700, 800, 900 and 1000<br/>
+#### **d_snp_aware / Garrisoned infantry sniper mode - advanced awareness**
+> Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
+#### **d_ai_pursue_rad / AI Advanced - enemy active pursuit radius**
+> Default: -1 (no)<br/>
+> Available options in meters: -1 (No), 10, 25, 50, 75, 100, 125, 150, 175, 200, 225, 250, 275, 300, 400, 500, 750 and 1000<br/>
+#### **d_ai_aggressiveshoot / AI Advanced - enemy shoots aggressively at players**
+> Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
+#### **d_ai_quickammo / AI Advanced - enemy granted frequent ammo refills**
+> Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
+#### **d_occ_cnt / Garrisoned infantry group count - occupy mode**
+> Default: 4<br/>
+> Available options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25 and 30<br/>
 #### **d_occ_rad / Occupy deployment radius**
 > Default: 250 (meter)<br/>
 > Available options (in meter): 125, 250 and 350<br/>
@@ -245,47 +273,14 @@
 #### **d_snp_rad / Sniper deployment radius**
 > Default: 425 (meter)<br/>
 > Available options (in meter): 250, 425, 650 and 900<br/>
-#### **d_snp_aware / Garrisoned infantry sniper mode - advanced awareness**
-> Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
-#### **d_ai_pursue_rad / AI Advanced - enemy active pursuit radius**
-> Default: -1 (no)<br/>
-> Available options in meters: -1 (No), 10, 25, 50, 75, 100, 125, 150, 175, 200, 225, 250, 275, 300, 400, 500, 750 and 1000<br/>
-#### **d_ai_aggressiveshoot / AI Advanced - enemy shoots aggressively at players**
-> Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
-#### **d_ai_quickammo / AI Advanced - enemy granted frequent ammo refills**
-> Default: 0 (No, disabled; 1 or Yes to enable it)<br/>
-#### **d_snp_skill / Garrisoned infantry sniper mode - general skill**
-> Default: -1<br/>
-> Available options: -1 (default), 0.1, 0.2, 0.3, 0.4 (low), 0.5, 0.6 (medium), 0.7, 0.8 (hard), 0.9 and 1.0 (insane)<br/>
-#### **d_snp_shake / Garrisoned infantry sniper mode - aimingShake skill**
-> Default: -1<br/>
-> Available options: -1 (default), 0.1, 0.2, 0.3, 0.4 (low), 0.5, 0.6 (medium), 0.7, 0.8 (hard), 0.9 and 1.0 (insane)<br/>
 #### **d_max_bar_cnt / Maximum number of enemy infantry barracks**
 > Default: 5<br/>
 > Available options: 1, 2, 3, 4, 5, 6 and 7<br/>
-#### **d_smallgrps / Reduce number of AI units in groups depending on player numbers**
-> Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
-> Reduces enemy AI group size depending on player numbers. Lower player number, lower group count.<br/>
 #### **d_max_camp_cnt / Maximum number of enemy camps to capture**
 > Default: -1<br/>
 > Available options: -1 (3-5), 1, 2, 3, 4 and 5<br/>
 #### **d_camp_center / Locate the first enemy camp to capture near the center of the main target**
 > Default: 0 (No, disabled; 1 or Yes to spawn the first camp close to the main target center)<br/>
-#### **d_WithAmbientRadio / With ambient radio:**
-> Default: 1 (Yes, enabled; 0 or No to disable<br/>
-#### **d_with_3Dicon / With 3D draw icon above wreck repair/ammo point:**
-> Default: 1 (Yes, enabled; 0 or No to disable<br/>
-#### **d_with_ai / With AI recruitment:**
-> Default: 1 (No, disabled; 0 or Yes to enable<br/>
-> When AI recruitment is enabled all players can mark artillery targets, call in artillery, call in a drop aircraft, call in CAS. They are also all engineers and medics.</br>
-#### **d_with_ai_features / With AI features but no AI recruit:**
-> Default: 1 (No, disabled; 0 or Yes to enable<br/>
-> Same as d_with_ai above, just no AI recruitment<br/>
-#### **d_max_ai / Recruit AI (max.):**
-> Default: 8<br/>
-> Available options: 4, 6, 8, 10, 12, 14 and 16<br/>
-#### **d_ai_alone_in_vehicle / AI can drive vehicle without a player inside:**
-> Default: 0 (Yes, enabled; 1 or No to disable<br/>
 #### **d_WithMHQTeleport / Teleport or spawn at MHQ:**
 > Default: 0 (Yes, enabled; 1 or No to disable<br/>
 #### **d_MHQDisableNearMT / Disable MHQ if less than x m away from MT:**
@@ -323,6 +318,14 @@
 #### **d_WithIsleDefense / With isle defense:**
 > Default: 0 (Yes, enabled; 1 or No to disable<br/>
 > Currently completely disabled as AI driving and path finding is not a strength of the game<br/>
+#### **d_without_sm_bonus / Without sidemission bonus vehicles:**
+> Default: 1 (No, disabled; 0 or Yes for no bonus vecs)<br/>
+> If enabled no side mission bonus vehicle spawns if a side mission is resolved (see [Malden NBV version](https://github.com/Xeno69/Domination/wiki/Versions-and-needed-mods-addons#NBV) )</br>
+#### **d_smallgrps / Reduce number of AI units in groups depending on player numbers**
+> Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
+> Reduces enemy AI group size depending on player numbers. Lower player number, lower group count.<br/>
+#### **d_skillfps / Adjust AI subskill if server FPS is low**
+> Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 #### **d_ParaAtBase / Parachute from base:**
 > Default: 0 (Yes, enabled; 1 or No to disable<br/>
 #### **d_HALOWaitTime / HALO at base wait time:**
