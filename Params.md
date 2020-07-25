@@ -25,6 +25,9 @@
 >   - Default Mission Type (0), means main targets and side missions can be played<br/>
 >   - Main Targets Only (1), only main targets will spawn<br/>
 >   - Side Missions Only (2), only side missions will show up<br/>
+#### **d_retakefarps / Retake Farps**
+> Default: 0 (Yes), 1 (No) to turn it off<br/>
+> If disabled (1, No) then all Farps are available at mission start<br/>
 #### **d_with_MainTargetEvents / Main target random events:**
 > Default: 0 (Never)<br/>
 > Available options:<br/>
@@ -313,8 +316,8 @@
 > Default: 0<br/>
 > Available options: 0 (Normal), 1 (Less) and 2 (None)<br/>
 #### **d_EnemySkill / Skill Enemy:**
-> Default: 0<br/>
-> Available options: 1 (Low), 2 (Normal) and 3 (High)<br/>
+> Default: 2<br/>
+> Available options: 0 (Very Low), 1 (Low), 2 (Normal), 3 (High) and 4 (Very High)<br/>
 #### **d_WithIsleDefense / With isle defense:**
 > Default: 0 (Yes, enabled; 1 or No to disable<br/>
 > Currently completely disabled as AI driving and path finding is not a strength of the game<br/>
