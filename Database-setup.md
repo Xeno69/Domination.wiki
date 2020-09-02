@@ -5,7 +5,7 @@ The following is based on the free mySQL database [mariaDB](https://mariadb.org/
 <br/>
 1. You need to download the required files
    - [mariaDB download](https://downloads.mariadb.org/)
-   - [extDB3 download](https://bitbucket.org/torndeco/extdb3/downloads/)
+   - [extDB3 download](https://github.com/SteezCram/extDB3/)
 
 2. Now install all the packages and copy some files in the correct folders
    * Install mariadb (and don’t forget to install the HeidiSQL tool from mariadb too).
