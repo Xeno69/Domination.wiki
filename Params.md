@@ -60,6 +60,8 @@
 >   - Low number of AI units and radio tower destroyed (2)<br/>
 #### **d_mt_respawngroups / Respawn main target enemy AI groups as reinforcements:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
+#### **d_ai_persistent_corpses / Persistent AI corpses**
+> Default: 1 (No, disabled; 0 or Yes to enable it)<br/>
 #### **d_weather / Internal weather system:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 #### **d_enable_fog / Enable fog (internal weather system):**
@@ -151,6 +153,9 @@
 #### **d_WithRevive / With revive:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled no revive is available, players can then only spawn at one of the available spawn points when they die<br/>
+#### **d_ACEMedicalR / Use ACE Medical Revive and not mission Revive (if ACE is available):**
+> Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
+> If disabled the mission uses it's own revive instead of the ACE one<br/>
 #### **d_WithReviveSpectating / With revive spectating:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled players can only see themself when they are in unconscious state<br/>
@@ -176,9 +181,6 @@
 >   - Off (0)<br/>
 >   - Names (1)<br/>
 >   - Health (2)<br/>
-#### **d_no_3rd_person / No 3rd person:**
-> Default: 1 (No, disabled; 0 or Yes to enable 3rd person)<br/>
-> If enabled turns off 3rd person view for players on foot (infantry) when 3rd person is enabled on the server<br/>
 #### **d_show_player_marker / Player marker:**
 > Default: 1<br/>
 > Available options:<br/>
