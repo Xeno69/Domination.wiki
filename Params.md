@@ -130,8 +130,12 @@
 > Default: 0 (Yes, enabled; 1 or No for no vd change)<br/>
 > If disabled players can not change their client viewdistance<br/>
 #### **d_with_ai / With AI recruitment:**
-> Default: 1 (No, disabled; 0 or Yes to enable<br/>
+> Default: 1<br/>
 > When AI recruitment is enabled all players can mark artillery targets, call in artillery, call in a drop aircraft, call in CAS. They are also all engineers and medics.</br>
+> Available options:<br/>
+>   - Enabled (0)<br/>
+>   - Disabled (1)<br/>
+>   - Enabled but block recruited AI from entering static weapons (2)<br/>
 #### **d_with_ai_features / With AI features but no AI recruit:**
 > Default: 1 (No, disabled; 0 or Yes to enable<br/>
 > Same as d_with_ai above, just no AI recruitment<br/>
@@ -238,6 +242,8 @@
 > Available options (in meters): 150, 250, 350 and 450<br/>
 #### **d_enable_civ_vehs_locked / Civilian vehicles - lock vehicles**
 > Default: 1 (Yes, enabled; 0 or No to disable)<br/>
+#### **d_tell_arty_cas / Always announce enemy artillery / CAS**
+> Default: 0 (No, enabled; 1 or Yes to disable it)<br/>
 #### **d_disable_airai / Disable enemy air**
 > Default: 0 (No, air ai enabled; 1 or Yes to disable air ai)<br/>
 #### **d_occ_bldgs / Enemy AI will occupy buildings**
@@ -313,10 +319,10 @@
 > If enabled a player needs pilot headgear and pilot uniform to fly<br/>
 #### **d_WithLessArmor / Armor at main targets:**
 > Default: 0<br/>
-> Available options: 0 (Normal), 1 (Less) and 2 (None)<br/>
+> Available options: 0 (Normal), 1 (Less), 2 (None) and -1 (Random)<br/>
 #### **d_WithLessArmor_side / Armor at side missions:**
 > Default: 0<br/>
-> Available options: 0 (Normal), 1 (Less) and 2 (None)<br/>
+> Available options: 0 (Normal), 1 (Less) 2 (None) and -1 (Random)<br/>
 #### **d_EnemySkill / Skill Enemy:**
 > Default: 2<br/>
 > Available options: 0 (Very Low), 1 (Low), 2 (Normal), 3 (High) and 4 (Very High)<br/>
