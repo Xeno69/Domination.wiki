@@ -76,3 +76,24 @@ Please note that those settings will overwrite the ones in the mission init file
 #### **d_launcher_cooldown**
 > Default: 120<br/>
 > Launcher cooldown time when a player fires a guided launcher. If set to 0 there will be no cooldown time<br/>
+#### **d_number_attack_planes**
+> Default: 1<br/>
+> Number of attack planes simultaneously over the main target<br/>
+#### **d_number_attack_choppers**
+> Default: 1<br/>
+> Number of attack choppers simultaneously over the main target<br/>
+#### **d_number_light_attack_choppers**
+> Default: 1<br/>
+> Number of light attack choppers simultaneously over the main target<br/>
+#### **d_number_attack_uavs**
+> Default: 1<br/>
+> Number of UAVs simultaneously over the main target<br/>
+#### **d_noambient_bf_sounds**
+> Default: false<br/>
+> If set to true it dsiables the ambient sound at main targets<br/>
+#### **d_time_until_next_sidemission**
+> Default: [[10,300],[20,400],[30,500],[500,600]]<br/>
+> With 10 players it takes 300 seconds, with 20 players 400 seconds and so on<br/>
+#### **d_uids_def_choppers**
+> Default: []<br/>
+> Add player UIDs from players who are allowed too fly the initial base choppers; for Example: ["784938984678349"]; Empty = no check<br/>
