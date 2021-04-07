@@ -66,6 +66,6 @@
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
 ***
 #### **Unsung**
-* **Unsung Blufor** (co40_domination_4_30_blufor_usnung.song_bin_tanh.pbo)<br/><br/>
+* **Unsung Blufor** (co40_domination_x_xx_blufor_usnung.song_bin_tanh.pbo)<br/><br/>
     > Needs the Unsung mod<br/>
     > [Unsung Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=943001311)<br/>
