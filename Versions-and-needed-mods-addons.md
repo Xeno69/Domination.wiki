@@ -65,11 +65,6 @@
     > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
 ***
-#### **Rosche**
-* **Rosche Blufor** (co40_domination_x_xx_blufor.wl_rosche.pbo)<br/><br/>
-    > Needs the Rosche island<br/>
-    > [Rosche, Germany Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)<br/>
-***
 #### **Unsung**
 * **Unsung Blufor** (co40_domination_4_30_blufor_usnung.song_bin_tanh.pbo)<br/><br/>
     > Needs the Unsung mod<br/>
