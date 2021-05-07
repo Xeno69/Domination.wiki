@@ -64,8 +64,13 @@
     > Needs IFA3 and CUP Terrains - Core<br/>
     > [IFA3 Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=660460283)<br/>
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
+
 ***
 #### **Unsung**
 * **Unsung Blufor** (co40_domination_x_xx_blufor_usnung.song_bin_tanh.pbo)<br/><br/>
     > Needs the Unsung mod<br/>
     > [Unsung Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=943001311)<br/>
+
+#### **Global Mobilization DLC**
+* **Weferlingen Blufor** (co40_domination_x_xx_blufor.cam_lao_nam.pbo)
+    > [Need S.O.G. Prairie Fire DLC](https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/)
