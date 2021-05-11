@@ -261,7 +261,7 @@
 > Default: 1 (Yes, enabled; 0 or No to disable)<br/>
 #### **d_tell_arty_cas / Always announce enemy artillery / CAS**
 > Default: 0 (No, enabled; 1 or Yes to disable it)<br/>
-#### **d_disable_airai / Disable enemy air**
+#### **d_disable_airai / Disable enemy air AI**
 > Default: 0 (No, air ai enabled; 1 or Yes to disable air ai)<br/>
 #### **d_occ_bldgs / Enemy AI will occupy buildings**
 > Default: 1 (Yes, enabled; 0 or No to disable)<br/>
