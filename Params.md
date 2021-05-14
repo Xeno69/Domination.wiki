@@ -4,7 +4,7 @@
 
 **Available params (first description.ext/database, second server lobby):**
 #### **d_MainTargets_num / Main Targets**
-> Default: Complete, ordered (-1 in description.ext)<br/>
+> Default: Complete, ordered (9998 in description.ext)<br/>
 > Number of main targets that will be played. Number depends on the island used<br/>
 > Complete, ordered means all targets will be used in proper sequence<br/>
 #### **d_TimeOfDay / Time of day**
@@ -18,7 +18,7 @@
 > If enabled (0, Yes) then players will have no sway<br/>
 #### **d_with_targetselect_count / Players can select from available targets:**
 > Default: 4<br/>
-> Number of main targets players can select next target, Entire map/-1 for all targets, Off/0 to turn off targetselect<br/>
+> Number of main targets players can select next target, Entire map/9999 for all targets, Off/0 to turn off targetselect<br/>
 #### **d_MissionType / Mission Type:**
 > Default: 0<br/>
 > Available options:<br/>
@@ -340,10 +340,10 @@
 > If enabled a player needs pilot headgear and pilot uniform to fly<br/>
 #### **d_WithLessArmor / Armor at main targets:**
 > Default: 0<br/>
-> Available options: 0 (Normal), 1 (Less), 2 (None) and -1 (Random)<br/>
+> Available options: 0 (Normal), 1 (Less), 2 (None) and 3 (Random)<br/>
 #### **d_WithLessArmor_side / Armor at side missions:**
 > Default: 0<br/>
-> Available options: 0 (Normal), 1 (Less) 2 (None) and -1 (Random)<br/>
+> Available options: 0 (Normal), 1 (Less) 2 (None) and 3 (Random)<br/>
 #### **d_EnemySkill / Skill Enemy:**
 > Default: 2<br/>
 > Available options: 0 (Very Low), 1 (Low), 2 (Normal), 3 (High) and 4 (Very High)<br/>
@@ -392,7 +392,7 @@
 > Score a player gets subtracted for killing another player<br/>
 #### **d_WreckDeleteTime / Delete wrecks after:**
 > Default: 3600<br/>
-> Available options: 1800, 3600, 5400, 7200 and -1 (Never)<br/>
+> Available options: 1800, 3600, 5400, 7200 and 1010101 (Never)<br/>
 > This is only for bonus vehicle wrecks players get when solving a side mission or a main target<br/>
 #### **d_WreckMaxRepair / Wreck max repairs:**
 > Default: 3<br/>
