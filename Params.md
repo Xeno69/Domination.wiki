@@ -60,6 +60,11 @@
 >   - Low number of AI units and radio tower destroyed (2)<br/>
 #### **d_mt_respawngroups / Respawn main target enemy AI groups as reinforcements:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
+#### **d_bar_mhq_destroy / AO enemy barracks and vehicle MHQ has to be destroyed by explosives**
+> Default: 1 (Yes, enabled; 1 or No to disable it)<br/>
+> If set to no or 0 then you have to take barracks and vehicle MHQ like camps
+#### **d_allow_observers / Enemy AI observers for artillery and CAS at AO**
+> Default: 1 (Yes, enabled; 0 or No to disable it)<br/>
 #### **d_ai_persistent_corpses / Persistent AI corpses**
 > Default: 1 (No, disabled; 0 or Yes to enable it)<br/>
 #### **d_weather / Internal weather system:**
@@ -370,11 +375,11 @@
 > Default: 2000 (meter)<br/>
 > Available options (in meter): 500, 700, 888, 1000, 2000 and 5000<br/>
 #### **d_LockArmored / Lock armored enemy armored vecs:**
-> Default: 1 (No, disabled; 0 or Yes to enable<br/>
+> Default: 1 (No, disabled; 1 or Yes to enable<br/>
 #### **d_LockCars / Lock armored enemy cars:**
-> Default: 1 (No, disabled; 0 or Yes to enable<br/>
+> Default: 1 (No, disabled; 1 or Yes to enable<br/>
 #### **d_LockAir / Lock armored enemy air vecs:**
-> Default: 1 (No, disabled; 0 or Yes to enable<br/>
+> Default: 1 (No, disabled; 1 or Yes to enable<br/>
 #### **d_enemy_vecs_lift / Enemy AI vehicles can be air lifted:**
 > Default: 0 (Yes, enabled; 1 or No to disable<br/>
 #### **d_maxnum_tks_forkick / Max number TKs for kick:**
