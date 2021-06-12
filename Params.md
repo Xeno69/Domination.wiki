@@ -147,6 +147,8 @@
 >   - Enabled (0)<br/>
 >   - Disabled (1)<br/>
 >   - Enabled but block recruited AI from entering static weapons (2)<br/>
+>   - Enabled, but with dynamic AI recritment. Means, 1 player = d_max_ai recruitable, more players less AI recruitable, over 20 players, no AI recruitment possible (3)<br/>
+>   - Enabled (4), same as 3 but block recruited AI from entering static weapons<br/>
 #### **d_with_ai_features / With AI features but no AI recruit:**
 > Default: 1 (No, disabled; 0 or Yes to enable<br/>
 > Same as d_with_ai above, just no AI recruitment<br/>
