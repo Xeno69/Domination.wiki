@@ -8,15 +8,16 @@ There are many, many mission parameters for Domination.  Resources here can help
 
 To see the full list of mission parameters with detailed descriptions see [Params](https://github.com/Xeno69/Domination/wiki/Params).
 
-Some 
-
 * Domination automatically balances some of the infantry counts according to the armor setting.
+* Be aware of the default AI difficulty and set accordingly.
 * Civilians may be enabled. Areas of focus are randomly generated. This has a negative impact on server performance.
 * Group counts for each infantry category may be set with a discrete number or with an automated calculation (low / medium / high) based on the terrain and available structures.
 
-**configurable**
+**enemy groups**
 
-number of these groups is determined by a specific mission parameter
+The number of enemy groups in the maintarget area is determined by mission parameters as a discrete number or low / medium / high.
+
+**enemy types**
 
 * occupy infantry - spawn inside buildings, free to move immediately
 * ambush infantry - spawn inside buildings, free to move when firedNear is triggered within 69m
