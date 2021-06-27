@@ -17,12 +17,22 @@ To see the full list of mission parameters with detailed descriptions see [Param
 
 The number of enemy groups in the maintarget area is determined by mission parameters as a discrete number or low / medium / high.
 
-**enemy types**
+**enemy types - infantry**
 
-* occupy infantry - spawn inside buildings, free to move immediately
-* ambush infantry - spawn inside buildings, free to move when firedNear is triggered within 69m
-* overwatch infantry - spawn inside buildings, never move
-* sniper infantry - spawn in high elevation positions in a building or on roof
+* occupy - spawn inside buildings, free to move immediately
+* ambush - spawn inside buildings, free to move when firedNear is triggered within 69m
+* overwatch - spawn inside buildings, never move
+* sniper - spawn in high elevation positions in a building or on roof
+* guard - spawn in target area with a small camp
+* guard static - spawn in a MG or GL with sandbags
+* patrol - spawn and follow random waypoints
+* observer - spawn and follow random waypoints, call in artillery or airstrike on players if they have line of sight
+
+**enemy types - vehicle**
+
+* guard - tanks, tracked and wheeled APCs, trucks with MG or GL
+* guard static - tanks, tracked APCs, AA vehicles
+* patrol - tanks, tracked and wheeled APCs, trucks with MG or GL, observation UAV
 
 # Database setup
 
