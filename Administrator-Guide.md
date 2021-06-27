@@ -35,3 +35,24 @@ With a connected database the following Domination data will be preserved across
 * player scores and ranks
 
 More detailed instructions to configure a database for Domination can be found at [Database setup](https://github.com/Xeno69/Domination/wiki/Database-setup).
+
+# Set mission configuration in server.cfg
+
+Edit the server configuration file server.cfg and set your favorite Domination configurations. This is an alternative to storing the configurations in an external database by putting the values directly into a server text file.
+
+Example:
+
+class Missions
+{
+  class Domination
+  {
+    template = "co40_domination_4_54_blufor.altis";
+    difficulty = "Recruit";
+    class Params
+    {
+      d_with_targetselect_count = 9999; // select more targets!
+      d_withsandstorm = 1;  // I don't like sand. It's all coarse, and rough, and irritating.
+    };
+  };
+};
+
