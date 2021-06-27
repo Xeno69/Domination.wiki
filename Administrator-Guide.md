@@ -36,7 +36,7 @@ With a connected database the following Domination data will be preserved across
 
 More detailed instructions to configure a database for Domination can be found at [Database setup](https://github.com/Xeno69/Domination/wiki/Database-setup).
 
-# Set mission configuration in server.cfg
+# Set mission configurations in server.cfg
 
 Edit the server configuration file server.cfg and set your favorite Domination configurations. This is an alternative to storing the configurations in an external database by putting the values directly into a server text file.
 
