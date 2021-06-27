@@ -42,6 +42,7 @@ Edit the server configuration file server.cfg and set your favorite Domination c
 
 Example:
 
+`
 class Missions
 {
   class Domination
@@ -55,4 +56,4 @@ class Missions
     };
   };
 };
-
+`
