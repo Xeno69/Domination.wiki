@@ -53,7 +53,7 @@ class Missions
     class Params
     {
       d_with_targetselect_count = 9999; // select more targets!
-      d_withsandstorm = 1;  // I don't like sand. It's all coarse, and rough, and irritating.
+      d_withsandstorm = 1;  // I don't like sand. It's all coarse and rough and irritating.
     };
   };
 };
