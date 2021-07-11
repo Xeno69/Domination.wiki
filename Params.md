@@ -377,7 +377,7 @@
 > Default: 2000 (meter)<br/>
 > Available options (in meter): 500, 700, 888, 1000, 2000 and 5000<br/>
 #### **d_LockArmored / Lock armored enemy armored vecs:**
-> Default: 1 (No, disabled; 1 or Yes to enable<br/>
+> Default: 1 (No, disabled; 0 or Yes to enable<br/>
 #### **d_LockCars / Lock armored enemy cars:**
 > Default: 1 (No, disabled; 1 or Yes to enable<br/>
 #### **d_LockAir / Lock armored enemy air vecs:**
