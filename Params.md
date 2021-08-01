@@ -168,7 +168,6 @@
 #### **d_EnableSimulationCamps / Enable simulation for enemy camps:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled the simulation for object compositions at main targets is enabled (means they can be destroyed)<br/>
-> If disabled players can not turn off grass (change terraingrid)<br/>
 #### **d_WithRevive / With revive:**
 > Default: 0 (Yes, enabled; 1 or No to disable it)<br/>
 > If disabled no revive is available, players can then only spawn at one of the available spawn points when they die<br/>
