@@ -27,7 +27,7 @@
     > [Needs Contact DLC (Livonia/Enoch island is part of the Contact DLC)](https://store.steampowered.com/app/1021790/Arma_3_Contact/)
 
 ***
-#### **Global Mobilization DLC**
+#### **Global Mobilization CDLC**
 * **Weferlingen Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_summer.pbo)
 * **Weferlingen Winter Blufor** (co40_domination_x_xx_blufor.gm_weferlingen_winter.pbo)<br/><br/>
     > [Need Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
@@ -72,6 +72,11 @@
     > [Unsung Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=943001311)<br/>
 
 ***
-#### **S.O.G. Prairie Fire DLC**
+#### **S.O.G. Prairie Fire CDLC**
 * **Cam Lao Nam Blufor** (co40_domination_x_xx_blufor.cam_lao_nam.pbo)
     > [Needs S.O.G. Prairie Fire DLC](https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/)
+
+***
+#### **Western Sahara CDLC**
+* **Sefrou-Ramal Blufor** (co40_domination_x_xx_blufor_ws.sefrouramal.pbo)
+    > [Needs Western Sahara CDLC](https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/)
