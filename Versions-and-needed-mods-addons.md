@@ -61,8 +61,8 @@
 ***
 #### **IFA3 AIO**
 * **IFA3 AIO** (co40_domination_x_xx_opfor_ifa3.staszow.pbo)<br/><br/>
-    > Needs IFA3 AIOand CUP Terrains - Core<br/>
-    > [IFA3 AIOSteam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)<br/>
+    > Needs IFA3 AIO and CUP Terrains - Core<br/>
+    > [IFA3 AIO Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)<br/>
     > [CUP Terrains - Core Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=583496184)<br/>
 
 ***
