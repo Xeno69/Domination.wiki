@@ -92,7 +92,7 @@ Please note that those settings will overwrite the ones in the mission init file
 > Default: false<br/>
 > If set to true it dsiables the ambient sound at main targets<br/>
 #### **d_time_until_next_sidemission**
-> Default: [[10,300],[20,400],[30,500],[500,600]]<br/>
+> Default: [ [10,300],[20,400],[30,500],[500,600]]<br/>
 > With 10 players it takes 300 seconds, with 20 players 400 seconds and so on<br/>
 #### **d_uids_def_choppers**
 > Default: []<br/>
