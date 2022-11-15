@@ -194,7 +194,7 @@
 >    - 850 (850) <br />
 >    - 1000 (1000) <br />
 
-#### **d_save_to_mpns / Save player and mission progress to missionProfileNamespace if no SQL database is available**
+#### **d_save_to_mpns / Save player and mission progress to missionProfileNamespace if no SQL database is available (also enables ranked play on the server)**
 > Default: 1 - Yes <br />
 > Available options: <br />
 >    - No (0) <br />
