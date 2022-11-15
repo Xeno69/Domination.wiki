@@ -525,7 +525,13 @@
 >    - No (0) <br />
 >    - Yes (1) <br />
 
-#### **d_WithVoicesDisabled / Disable voices:**
+#### **d_noambient_bf_sounds_setting / Disable ambient battlefield sounds:**
+> Default: 0 - No <br />
+> Available options: <br />
+>    - No (0) <br />
+>    - Yes (1) <br />
+
+#### **d_WithVoicesDisabled / Disable enemy voices (SOG DLC):**
 > Default: 0 - No <br />
 > Available options: <br />
 >    - No (0) <br />
