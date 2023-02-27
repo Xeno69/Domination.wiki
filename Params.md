@@ -194,7 +194,7 @@
 >    - 850 (850) <br />
 >    - 1000 (1000) <br />
 
-#### **d_save_to_mpns / Save player and mission progress to missionProfileNamespace if no SQL database is available (also enables ranked play on the server)**
+#### **d_save_to_mpns / Save player and mission progress to missionProfileNamespace if no SQL database is available. Enabling this feature will also enable ranked gameplay.**
 > Default: 1 - Yes <br />
 > Available options: <br />
 >    - No (0) <br />
@@ -308,6 +308,14 @@
 >    - Yes (0) <br />
 >    - No (1) <br />
 
+#### **d_sm_mt_protection / Side mission/main target protection from friendly CAS missiles and bombs**
+> Default: 0 - Off <br />
+> Available options: <br />
+>    - Off (0) <br />
+>    - Side mission only (1) <br />
+>    - Main target only (2) <br />
+>    - Side mission and main target (3) <br />
+
 #### **d_pylon_lodout / Pylon loadout enabled:**
 > Default: 0 - Yes <br />
 > Available options: <br />
@@ -394,6 +402,44 @@
 > Available options: <br />
 >    - Yes (0) <br />
 >    - No (1) <br />
+
+#### **d_with_ai / With AI features and recruitment:**
+> Default: 1 - No <br />
+> Available options: <br />
+>    - Yes (0) <br />
+>    - No (1) <br />
+>    - Yes, but AI may not enter static weapons (2) <br />
+>    - Dynamic AI recruitment (more players, less AI recruitable) (3) <br />
+>    - Dynamic AI recruitment (more players, less AI recruitable), but AI may not enter static weapons (4) <br />
+
+#### **d_with_ai_features / With AI features but no AI recruit:**
+> Default: 1 - No <br />
+> Available options: <br />
+>    - Yes (0) <br />
+>    - No (1) <br />
+
+#### **d_max_ai / Recruit AI (max.):**
+> Default: 8 <br />
+> Available options: <br />
+>    - 4 <br />
+>    - 6 <br />
+>    - 8 <br />
+>    - 10 <br />
+>    - 12 <br />
+>    - 14 <br />
+>    - 16 <br />
+
+#### **d_ai_alone_in_vehicle / AI can drive vehicle without a player inside:**
+> Default: 0 - Yes <br />
+> Available options: <br />
+>    - Yes (0) <br />
+>    - No (1) <br />
+
+#### **d_ai_silent / Bots are silent**
+> Default: 0 - No <br />
+> Available options: <br />
+>    - No (0) <br />
+>    - Yes (1) <br />
 
 #### **d_GrasAtStart / Grass:**
 > Default: 0 - Yes <br />
@@ -506,7 +552,7 @@
 >    - Marker only (2) <br />
 >    - Health (3) <br />
 
-#### **d_force_isstreamfriendlyui / Force no HUD**
+#### **d_force_isstreamfriendlyui / Force no HUD, reduced server messages and most HUD elements removed**
 > Default: 0 - No <br />
 > Available options: <br />
 >    - No (0) <br />
@@ -525,13 +571,7 @@
 >    - No (0) <br />
 >    - Yes (1) <br />
 
-#### **d_noambient_bf_sounds_setting / Disable ambient battlefield sounds:**
-> Default: 0 - No <br />
-> Available options: <br />
->    - No (0) <br />
->    - Yes (1) <br />
-
-#### **d_WithVoicesDisabled / Disable enemy voices (SOG DLC):**
+#### **d_WithVoicesDisabled / Disable enemy voices (SOG only):**
 > Default: 0 - No <br />
 > Available options: <br />
 >    - No (0) <br />
@@ -624,7 +664,7 @@
 >    - 240 (240) <br />
 >    - 300 (300) <br />
 
-#### **d_enable_extra_cas / Enable extra CAS ordnance - laser guided HE bomb, armed drone**
+#### **d_enable_extra_cas / Enable extra CAS ordnance**
 > Default: 0 - No <br />
 > Available options: <br />
 >    - No (0) <br />
@@ -666,6 +706,23 @@
 > Available options: <br />
 >    - Off (0) <br />
 >    - On (1) <br />
+
+#### **d_civ_type / Civilians - civilian type**
+> Default: 0 - default <br />
+> Available options: <br />
+>    - default (0) <br />
+>    - African civilians (1) <br />
+>    - Asian civilians (2) <br />
+>    - European civilians (3) <br />
+>    - Tanoan civilians (4) <br />
+>    - Chernarus civilians (CUP) (5) <br />
+>    - Chernarus civilians winter (CFP) (6) <br />
+>    - Afghanistan civilians (CFP) (7) <br />
+>    - African Christian civilians (CFP) (8) <br />
+>    - African Islamic civilians (CFP) (9) <br />
+>    - Asian civilians (CFP) (10) <br />
+>    - Malden civilians (CFP) (11) <br />
+>    - Middle East civilians (CFP) (12) <br />
 
 #### **d_civ_unitcount / Civilians - civilian unit count (walking)**
 > Default: 10 - 10 <br />
@@ -738,6 +795,16 @@
 >    - Medium (50) <br />
 >    - High (75) <br />
 >    - Maximum (100) <br />
+
+#### **d_civ_vehs_type / Civilian vehicles - vehicle type**
+> Default: 0 - default <br />
+> Available options: <br />
+>    - Default (0) <br />
+>    - City, high wealth (1) <br />
+>    - City (2) <br />
+>    - Rural (3) <br />
+>    - Rural (CUP) (4) <br />
+>    - Rural, low wealth (CUP) (5) <br />
 
 #### **d_enable_civ_vehs_rad / Civilian vehicles - spawn radius**
 > Default: 250 - 250m <br />
@@ -1175,6 +1242,7 @@
 >    - Less (1) <br />
 >    - None (2) <br />
 >    - Random (3) <br />
+>    - High (4) <br />
 
 #### **d_WithLessArmor_side / Armor at side missions:**
 > Default: 0 - Normal <br />
@@ -1232,6 +1300,8 @@
 >    - Central African Rebels (Community Factions Project) (3) <br />
 >    - Islamic State (Community Factions Project) (4) <br />
 >    - Sudanese Armed Forces (Community Factions Project) (5) <br />
+>    - Russian Armed Forces Desert (Community Factions Project) (6) <br />
+>    - Russian Armed Forces Winter (Russian Winter Retextures) (7) <br />
 
 #### **d_ParaAtBase / Parachute from base:**
 > Default: 0 - Yes <br />
