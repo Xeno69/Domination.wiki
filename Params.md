@@ -727,8 +727,9 @@
 >    - Takistan civilians (CUP) (13) <br />
 
 #### **d_civ_unitcount / Civilians - civilian unit count (walking)**
-> Default: 10 - 10 <br />
+> Default: None (0) <br />
 > Available options: <br />
+>    - None (0) <br />
 >    - 10 (10) <br />
 >    - 15 (15) <br />
 >    - 20 (20) <br />
