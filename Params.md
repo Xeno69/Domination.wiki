@@ -1302,6 +1302,9 @@
 >    - Sudanese Armed Forces (Community Factions Project) (5) <br />
 >    - Russian Armed Forces Desert (Community Factions Project) (6) <br />
 >    - Russian Armed Forces Winter (Russian Winter Retextures) (7) <br />
+>    - African Desert Civilian Militia (Community Factions Project) (8) <br />
+>    - ION Services (Urban) (3CB Factions) (9) <br />
+>    - Karzeghistan Royal Guard (Community Factions Project) (10) <br />
 
 #### **d_ParaAtBase / Parachute from base:**
 > Default: 0 - Yes <br />
