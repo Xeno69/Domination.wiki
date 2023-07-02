@@ -724,6 +724,7 @@
 >    - Asian civilians (CFP) (10) <br />
 >    - Malden civilians (CFP) (11) <br />
 >    - Middle East civilians (CFP) (12) <br />
+>    - Takistan civilians (CUP) (13) <br />
 
 #### **d_civ_unitcount / Civilians - civilian unit count (walking)**
 > Default: 10 - 10 <br />
