@@ -116,6 +116,7 @@
 >    - Always (-1) <br />
 >    - Always, multiple events (-2) <br />
 >    - Always, multiple events with guerrillas and defense (-3) <br />
+>    - Always, guerrillas and defense only (-5) <br />
 >    - All (-4) <br />
 
 #### **d_with_ranked / Ranked:**
