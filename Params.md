@@ -1306,6 +1306,15 @@
 >    - ION Services (Urban) (3CB Factions) (9) <br />
 >    - Karzeghistan Royal Guard (Community Factions Project) (10) <br />
 
+#### **d_guerrilla_factions / MODS REQUIRED - Guerrilla factions (experimental)**
+> Default: 0 - Default INDFOR <br />
+> Available options: <br />
+>    - Default INDFOR (0) <br />
+>    - Afghanistan Army (Community Factions Project) (1) <br />
+>    - South Sudan People's Defense Force (Community Factions Project) (2) <br />
+>    - Sudan Revolutionary Front (Community Factions Project) (3) <br />
+>    - East Asia INDFOR (Asian Factions for CUP) (4) <br />
+
 #### **d_ParaAtBase / Parachute from base:**
 > Default: 0 - Yes <br />
 > Available options: <br />
