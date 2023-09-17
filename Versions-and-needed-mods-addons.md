@@ -85,3 +85,9 @@
 #### **Western Sahara CDLC**
 * **Sefrou-Ramal Blufor** (co40_domination_x_xx_blufor_ws.sefrouramal.pbo)
     > [Needs Western Sahara CDLC](https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/)
+
+***
+#### **Spearhead 1944 CDLC**
+* **Normandy GER** (co40_domination_x_xx_ger.SPE_normandy.pbo)
+* **Normandy USA** (co40_domination_x_xx_usa.SPE_normandy.pbo)
+    > [Needs Spearhead 1944 CDLC](https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/)
