@@ -118,6 +118,19 @@
 >    - Always, multiple events with guerrillas and defense (-3) <br />
 >    - Always, guerrillas and defense only (-5) <br />
 >    - All (-4) <br />
+> Events list:
+>    - PILOT_RESCUE
+>    - POW_RESCUE
+>    - RABBIT_RESCUE
+>    - RESCUE_DEFEND
+>    - RESCUE_DEFUSE
+>    - KILL_TRIGGERMAN
+>    - CIV_RESISTANCE_INDEPENDENT
+>    - MARKED_FOR_DEATH
+>    - MARKED_FOR_DEATH_VIP_ESCORT
+>    - GUERRILLA_INFANTRY (guerrilla)
+>    - GUERRILLA_INFANTRY DEFEND (guerrilla, defense)
+>    - ENEMY_INCOMING (defense)
 
 #### **d_with_ranked / Ranked:**
 > Default: 1 - No <br />
