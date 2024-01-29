@@ -1322,7 +1322,7 @@
 >    - Yes (0) <br />
 >    - No (1) <br />
 
-#### **d_enemy_mercenaries / Enemy mercenaries (2035 only) - The 2035 Blu/Opfor mercenaries have less armor and are much easier to kill.  This option does not require mods since the mercenary classes are in the base 2035 game.**
+#### **d_enemy_mercenaries / Enemy mercenaries (2035 only) - The 2035 Blu/Opfor mercenaries have less armor and are much easier to kill.  This option does not require mods since the mercenary classes are in the base game (Arma 3 2035).**
 > Default: 0 - No <br />
 > Available options: <br />
 >    - No (0) <br />
