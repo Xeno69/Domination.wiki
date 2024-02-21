@@ -132,7 +132,7 @@ Domination servers support player-directed artillery.  There are two phases to e
 * (tag) mark the target
 * (execute) call the artillery strike
 
-The mark phase is available in the laser designator “scoped” view by using the mousewheel.
+The mark phase is available in the laser designator “scoped” view by using the mousewheel when the laser is turned on.
 
 The execute phase is available in the Domination menu.
 
@@ -141,6 +141,8 @@ Any player can tag an artillery target with a laser designator.  The type of art
 Who may execute an artillery strike varies from server settings.  Some servers will allow any player to execute the strike.  Other servers will restrict the execution to squad leaders and players in the artillery slots.
 
 _Why didn’t the artillery fire?_  Did you forget to execute the artillery?  Often players mark the artillery correctly but forget to issue the order to fire.
+
+_Why can't I see the artillery options in the laser designator?_ Did you forget to turn on the laser?
 
 Laser designator required to mark artillery and CAS
 
