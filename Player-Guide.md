@@ -129,7 +129,7 @@ The process of establishing an MHQ usually only needs to happen once at a target
 
 Domination servers support player-directed artillery.  There are two phases to executing artillery in Domination:
 
-* (tag) mark the target
+* (mark) tag the target
 * (execute) call the artillery strike
 
 The mark phase is available in the laser designator “scoped” view by using the mousewheel when the laser is turned on.
