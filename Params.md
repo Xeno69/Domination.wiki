@@ -679,7 +679,8 @@
 >    - 240 (240) <br />
 >    - 300 (300) <br />
 
-#### **d_enable_extra_cas / Enable extra CAS ordnance - laser guided 500lb HE bomb, combat UAV, napalm (SOG)**
+#### **d_enable_extra_cas / Enable extra CAS ordnance**
+> Laser guided 500lb HE bomb, combat UAV, napalm (SOG)
 > Default: 0 - No <br />
 > Available options: <br />
 >    - No (0) <br />
