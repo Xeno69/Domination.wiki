@@ -305,6 +305,12 @@
 >    - Yes (0) <br />
 >    - No (1) <br />
 
+#### **d_disable_dom_weapon_mgmt/ Disable Domination weapon management and take any weapon:**
+> Default: 0 - No <br />
+> Available options: <br />
+>    - No (0) <br />
+>    - Yes (1) <br />
+
 #### **d_no_mortar_ar / Mortar bag packs in Virtual Arsenal:**
 > Default: 1 - No <br />
 > Available options: <br />
@@ -808,7 +814,7 @@
 > Default: 0 - Off <br />
 > Available options: <br />
 >    - Off (0) <br />
->    - VeryLow (10) <br />
+>    - VeryLow (5) <br />
 >    - Low (25) <br />
 >    - Medium (50) <br />
 >    - High (75) <br />
@@ -823,6 +829,8 @@
 >    - Rural (3) <br />
 >    - Rural (CUP) (4) <br />
 >    - Rural, low wealth (CUP) (5) <br />
+>    - City, low wealth (CUP) (6) <br />
+>    - City, low wealth (CFP) (7) <br />
 
 #### **d_enable_civ_vehs_rad / Civilian vehicles - spawn radius**
 > Default: 250 - 250m <br />
@@ -831,6 +839,12 @@
 >    - 250m (250) <br />
 >    - 350m (350) <br />
 >    - 450m (450) <br />
+
+#### **d_enable_civ_vehs_damaged_appearance/ Civilian vehicles - damaged appearance**
+> Default: 0 - No <br />
+> Available options: <br />
+>    - No (0) <br />
+>    - Yes (1) <br />
 
 #### **d_enable_civ_vehs_locked / Civilian vehicles - lock vehicles**
 > Default: 1 - Yes <br />
@@ -1147,6 +1161,12 @@
 >    - 14 (14) <br />
 >    - 15 (15) <br />
 
+#### **d_enable_randomized_guard_and_patrol/ Enable randomized guard and patrol groups**
+> Default: 1 - Yes <br />
+> Available options: <br />
+>    - No (0) <br />
+>    - Yes (1) <br />
+
 #### **d_always_max_groups / Enemy infantry - always choose maximum number of groups**
 > Default: 0 - No <br />
 > Available options: <br />
@@ -1304,6 +1324,7 @@
 > Available options: <br />
 >    - Yes (0) <br />
 >    - No (1) <br />
+>    - Extra (mobile SAM and other AA) (2) <br />
 
 #### **d_without_sm_bonus / Without sidemission bonus vehicles:**
 > Default: 1 - No <br />
@@ -1343,15 +1364,32 @@
 >    - African Desert Civilian Militia (Community Factions Project) (8) <br />
 >    - ION Services (Urban) (3CB Factions) (9) <br />
 >    - Karzeghistan Royal Guard (Community Factions Project) (10) <br />
+>    - Russian Armed Forces (CUP) (11) <br />
+>    - Russian Armed Forces Winter (CUP) (12) <br />
+>    - Takistani Armed Forces (CUP) (13) <br />
+>    - Russian Armed Forces (RHS) (14) <br />
+>    - PMC Wagner Woodland (CUP) (15) <br />
+>    - PMC Wagner Winter (CUP) (16) <br />
+>    - PMC Wagner Desert (CUP) (17) <br />
+>    - left empty (18) <br />
+>    - Russian Armed Forces Summer (CUP) (19) <br />
 
 #### **d_guerrilla_factions / MODS REQUIRED - Guerrilla factions (experimental)**
 > Default: 0 - Default INDFOR <br />
 > Available options: <br />
 >    - Default INDFOR (0) <br />
->    - Afghanistan Army (Community Factions Project) (1) <br />
->    - South Sudan People's Defense Force (Community Factions Project) (2) <br />
->    - Sudan Revolutionary Front (Community Factions Project) (3) <br />
+>    - Afghanistan Army INDFOR (Community Factions Project) (1) <br />
+>    - South Sudan People's Defense Force INDFOR (Community Factions Project) (2) <br />
+>    - Sudan Revolutionary Front INDFOR (Community Factions Project) (3) <br />
 >    - East Asia INDFOR (Asian Factions for CUP) (4) <br />
+>    - ION INDFOR (CUP) (5) <br />
+>    - ION Arctic INDFOR (CUP) (6) <br />
+>    - Takistani Local Miltia INDFOR (CUP) (7) <br />
+>    - Western Ultranationalists INDFOR (CUP) (8) <br />
+>    - UN Forest INDFOR (CUP) (9) <br />
+>    - UN Desert INDFOR (CUP) (10) <br />
+>    - 2035 FIA INDFOR (11) <br />
+>    - 2035 Syndikat INDFOR (12) <br />
 
 #### **d_ParaAtBase / Parachute from base:**
 > Default: 0 - Yes <br />
