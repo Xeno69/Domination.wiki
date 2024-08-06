@@ -941,6 +941,7 @@
 > Available options: <br />
 >    - No (0) <br />
 >    - Yes (1) <br />
+>    - Advanced (AI uses RPGs against infantry) (2) <br />
 
 #### **d_ai_quickammo / AI Advanced - enemy granted frequent ammo refills**
 > Default: 0 - No <br />
@@ -1350,7 +1351,7 @@
 >    - No (0) <br />
 >    - Yes (1) <br />
 
-#### **d_enemy_factions / MODS REQUIRED - Enemy factions (experimental)**
+#### **d_enemy_factions / MODS REQUIRED - Enemy factions**
 > Default: 0 - Default <br />
 > Available options: <br />
 >    - Default (0) <br />
@@ -1374,7 +1375,7 @@
 >    - left empty (18) <br />
 >    - Russian Armed Forces Summer (CUP) (19) <br />
 
-#### **d_guerrilla_factions / MODS REQUIRED - Guerrilla factions (experimental)**
+#### **d_guerrilla_factions / MODS REQUIRED - Guerrilla factions**
 > Default: 0 - Default INDFOR <br />
 > Available options: <br />
 >    - Default INDFOR (0) <br />
